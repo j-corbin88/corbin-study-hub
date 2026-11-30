@@ -396,7 +396,7 @@ STUDY.content.cole.latin = STUDY.content.cole.latin || [];
 STUDY.content.cole.latin.push({
   id: "latin-ch3-practice", unit: "Chapter 3", title: "Chapter 3 practice test", type: "test", generated: true,
   intro: "Practice questions built from the Latin Ch. 3 sample quiz: emotion words, question words, numbers, analogies, the Greek alphabet and Greek numbers.",
-  topics: { 1: "Emotion words", 2: "Question words", 3: "Numbers 1-20", 4: "Chapter words and analogies", 5: "Greek letters", 6: "Greek numbers 1-10" },
+  topics: { 1: "Emotion words", 2: "Question words", 3: "Numbers 1-20", 4: "Chapter words and analogies", 5: "Greek letters", 6: "Greek numbers 1-10", 7: "Place words" },
   questions: [
   {
     "n": 1,
@@ -1930,6 +1930,230 @@ STUDY.content.cole.latin.push({
     "ans": 1,
     "cole": null,
     "why": "ἐννέα (ennea) = 9."
+  },
+  {
+    "n": 111,
+    "ch": 2,
+    "q": "What does \"qualis\" ask?",
+    "opts": [
+      "Who?",
+      "What sort (kind) of?",
+      "Where?",
+      "How many?"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "qualis = what sort of?"
+  },
+  {
+    "n": 112,
+    "ch": 2,
+    "q": "What does \"-ne\" at the end of a word mean in a question?",
+    "opts": [
+      "How many?",
+      "Is it? (turns a statement into a yes/no question)",
+      "Who?",
+      "Where?"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "ne = is it? (yes/no question marker)."
+  },
+  {
+    "n": 113,
+    "ch": 2,
+    "q": "What does \"Quomodo se habet?\" mean?",
+    "opts": [
+      "How are you?",
+      "How many are there?",
+      "How is he/she doing?",
+      "Where is he?"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "se habet = he/she is (doing); te habes = you are."
+  },
+  {
+    "n": 114,
+    "ch": 2,
+    "q": "Which question word means \"what sort of\"?",
+    "opts": [
+      "quot",
+      "ubi",
+      "quid",
+      "qualis"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "qualis = what sort of; quot = how many; quid = what; ubi = where."
+  },
+  {
+    "n": 115,
+    "ch": 7,
+    "q": "What does \"in urbe\" mean?",
+    "opts": [
+      "in the sky",
+      "in the forest",
+      "in the cave",
+      "in the city"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "in urbe = in the city."
+  },
+  {
+    "n": 116,
+    "ch": 7,
+    "q": "What does \"in silva\" mean?",
+    "opts": [
+      "in the forest",
+      "in the city",
+      "on the island",
+      "in the ocean"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "in silva = in the forest."
+  },
+  {
+    "n": 117,
+    "ch": 7,
+    "q": "What does \"in caelo\" mean?",
+    "opts": [
+      "in the city",
+      "in the sky",
+      "in the ocean",
+      "in the mountains"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "in caelo = in the sky."
+  },
+  {
+    "n": 118,
+    "ch": 7,
+    "q": "What does \"in spelunca\" mean?",
+    "opts": [
+      "in the sky",
+      "in the cave",
+      "in the forest",
+      "on the island"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "in spelunca = in the cave."
+  },
+  {
+    "n": 119,
+    "ch": 7,
+    "q": "What does \"in oceano\" mean?",
+    "opts": [
+      "in the cave",
+      "in the city",
+      "in the sky",
+      "in the ocean"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "in oceano = in the ocean."
+  },
+  {
+    "n": 120,
+    "ch": 7,
+    "q": "What does \"in montibus\" mean?",
+    "opts": [
+      "on the island",
+      "in the forest",
+      "in the ocean",
+      "in the mountains"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "in montibus = in the mountains."
+  },
+  {
+    "n": 121,
+    "ch": 7,
+    "q": "What does \"in insula\" mean?",
+    "opts": [
+      "in the cave",
+      "in the mountains",
+      "in the city",
+      "on the island"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "in insula = on the island."
+  },
+  {
+    "n": 122,
+    "ch": 7,
+    "q": "Which Latin place phrase means \"in the city\"?",
+    "opts": [
+      "in oceano",
+      "in spelunca",
+      "in silva",
+      "in urbe"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "in the city = in urbe."
+  },
+  {
+    "n": 123,
+    "ch": 7,
+    "q": "Which Latin place phrase means \"in the sky\"?",
+    "opts": [
+      "in silva",
+      "in caelo",
+      "in montibus",
+      "in insula"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "in the sky = in caelo."
+  },
+  {
+    "n": 124,
+    "ch": 7,
+    "q": "Which Latin place phrase means \"in the cave\"?",
+    "opts": [
+      "in oceano",
+      "in urbe",
+      "in insula",
+      "in spelunca"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "in the cave = in spelunca."
+  },
+  {
+    "n": 125,
+    "ch": 7,
+    "q": "Which Latin place phrase means \"on the island\"?",
+    "opts": [
+      "in spelunca",
+      "in oceano",
+      "in insula",
+      "in caelo"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "on the island = in insula."
+  },
+  {
+    "n": 126,
+    "ch": 7,
+    "q": "What does \"Ubi versatur?\" ask?",
+    "opts": [
+      "Where is he/she?",
+      "Who is he?",
+      "How many are there?",
+      "How is he doing?"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "ubi = where; versatur = he/she is located."
   }
 ],
   terms: [
@@ -2264,6 +2488,46 @@ STUDY.content.cole.latin.push({
   {
     "word": "δέκα",
     "def": "10 in Greek (deka); Latin decem"
+  },
+  {
+    "word": "in urbe",
+    "def": "in the city"
+  },
+  {
+    "word": "in silva",
+    "def": "in the forest"
+  },
+  {
+    "word": "in caelo",
+    "def": "in the sky"
+  },
+  {
+    "word": "in spelunca",
+    "def": "in the cave"
+  },
+  {
+    "word": "in oceano",
+    "def": "in the ocean"
+  },
+  {
+    "word": "in montibus",
+    "def": "in the mountains"
+  },
+  {
+    "word": "in insula",
+    "def": "on the island"
+  },
+  {
+    "word": "qualis",
+    "def": "what sort of?"
+  },
+  {
+    "word": "-ne",
+    "def": "is it? (yes/no question)"
+  },
+  {
+    "word": "Ubi versatur?",
+    "def": "Where is he/she?"
   }
 ]
 });
