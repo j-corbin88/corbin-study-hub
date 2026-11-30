@@ -4,7 +4,6 @@ window.STUDY = window.STUDY || { content: {} };
 STUDY.needs = {
   updated: "2026-11-29",
   cole: [
-    { subject: "latin", what: "Chapter 3 vocabulary, Greek letters and emotion words (packet pp. 4 and 13), numbers 1-20, question words, place words, the listed Greek words", due: "2026-12-03", why: "Latin Ch. 3 closed note quiz" },
     { subject: "math", what: "Rates and unit rates notes", due: "2026-12-04", why: "Math quiz on rates and unit rates" },
     { subject: "science", what: "Virus notes or study guide", due: "2026-12-07", why: "Viruses and Bacteria test (bacteria cell set is ready)" },
     { subject: "science", what: "Extra credit instructions", due: "2026-12-07", why: "Viruses and Bacteria test extra credit" },

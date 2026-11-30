@@ -390,3 +390,784 @@ STUDY.content.cole.english.unshift({
     ] }
   ]
 });
+
+// Latin: Chapter 3 practice test built from the "Sample/Fake Quiz" packet (actual quiz Thu Dec 3).
+STUDY.content.cole.latin = STUDY.content.cole.latin || [];
+STUDY.content.cole.latin.push({
+  id: "latin-ch3-practice", unit: "Chapter 3", title: "Chapter 3 practice test", type: "test", generated: true,
+  intro: "Practice questions built from the Latin Ch. 3 sample quiz: emotion words, question words, numbers, analogies and Greek letters.",
+  topics: { 1: "Emotion words", 2: "Question words", 3: "Numbers 1-20", 4: "Chapter words and analogies", 5: "Greek letters" },
+  questions: [
+  {
+    "n": 1,
+    "ch": 1,
+    "q": "What does \"aestuo\" mean?",
+    "opts": [
+      "I am hot",
+      "I am hungry",
+      "I am tired",
+      "I am sick"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "aestuo = I am hot."
+  },
+  {
+    "n": 2,
+    "ch": 1,
+    "q": "What does \"esurio\" mean?",
+    "opts": [
+      "I am tired",
+      "I am in love",
+      "I am hot",
+      "I am hungry"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "esurio = I am hungry."
+  },
+  {
+    "n": 3,
+    "ch": 1,
+    "q": "What does \"aegroto\" mean?",
+    "opts": [
+      "I am hot",
+      "I am hungry",
+      "I am in love",
+      "I am sick"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "aegroto = I am sick."
+  },
+  {
+    "n": 4,
+    "ch": 1,
+    "q": "What does \"defessus sum\" mean?",
+    "opts": [
+      "I am in love",
+      "I am tired",
+      "I am sick",
+      "I am hot"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "defessus sum = I am tired."
+  },
+  {
+    "n": 5,
+    "ch": 1,
+    "q": "What does \"afficior amore\" mean?",
+    "opts": [
+      "I am tired",
+      "I am in love",
+      "I am hungry",
+      "I am hot"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "afficior amore = I am in love."
+  },
+  {
+    "n": 6,
+    "ch": 1,
+    "q": "Which phrase means \"I am doing very badly\"?",
+    "opts": [
+      "bene me habeo",
+      "male me habeo",
+      "pessime me habeo",
+      "optime me habeo"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "pessime = worst/very badly; male = badly; optime = best/very well."
+  },
+  {
+    "n": 7,
+    "ch": 1,
+    "q": "What does \"optime me habeo\" mean?",
+    "opts": [
+      "I am hungry",
+      "I am doing great",
+      "I am doing badly",
+      "I am tired"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "optime = best, so optime me habeo = I am doing great."
+  },
+  {
+    "n": 8,
+    "ch": 1,
+    "q": "Which emoji group matches \"aestuo\"? (cactus, sweating face, hot springs)",
+    "opts": [
+      "Hungry (esurio)",
+      "Sick (aegroto)",
+      "Hot (aestuo)",
+      "Tired (defessus sum)"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Cactus, sweat and steam all say hot: aestuo."
+  },
+  {
+    "n": 9,
+    "ch": 1,
+    "q": "Someone answers the question \"Quomodo te habes?\" with \"male me habeo\". How are they?",
+    "opts": [
+      "Not good",
+      "In love",
+      "Hungry",
+      "Great"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "male me habeo = I am doing badly."
+  },
+  {
+    "n": 10,
+    "ch": 2,
+    "q": "Which question word does \"palaestra\" answer?",
+    "opts": [
+      "quis",
+      "quid",
+      "ubi"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "palaestra is a place, so: where?"
+  },
+  {
+    "n": 11,
+    "ch": 2,
+    "q": "Which question word does \"taberna\" answer?",
+    "opts": [
+      "quis",
+      "quid",
+      "ubi"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "taberna is a place, so: where?"
+  },
+  {
+    "n": 12,
+    "ch": 2,
+    "q": "Which question word does \"mercator\" answer?",
+    "opts": [
+      "ubi",
+      "quid",
+      "quis"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "mercator is a person, so: who?"
+  },
+  {
+    "n": 13,
+    "ch": 2,
+    "q": "Which question word does \"pater\" answer?",
+    "opts": [
+      "ubi",
+      "quid",
+      "quis"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "pater is a person, so: who?"
+  },
+  {
+    "n": 14,
+    "ch": 2,
+    "q": "Which question word does \"mater\" answer?",
+    "opts": [
+      "quis",
+      "quid",
+      "ubi"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "mater is a person, so: who?"
+  },
+  {
+    "n": 15,
+    "ch": 2,
+    "q": "Which question word does \"strigil\" answer?",
+    "opts": [
+      "ubi",
+      "quis",
+      "quid"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "strigil is a thing, so: what?"
+  },
+  {
+    "n": 16,
+    "ch": 2,
+    "q": "Which question word does \"toga\" answer?",
+    "opts": [
+      "ubi",
+      "quis",
+      "quid"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "toga is a thing, so: what?"
+  },
+  {
+    "n": 17,
+    "ch": 2,
+    "q": "What does \"Quomodo te habes?\" mean?",
+    "opts": [
+      "Who are you?",
+      "How are you?",
+      "Where are you?",
+      "What are you?"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "quomodo = how."
+  },
+  {
+    "n": 18,
+    "ch": 2,
+    "q": "What does \"Quot animalia sunt?\" ask?",
+    "opts": [
+      "What are the animals?",
+      "How many animals are there?",
+      "Where are the animals?",
+      "Who are the animals?"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "quot = how many."
+  },
+  {
+    "n": 19,
+    "ch": 2,
+    "q": "Which question word means \"how many\"?",
+    "opts": [
+      "ubi",
+      "quot",
+      "quomodo",
+      "quis"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "quot = how many; quis = who; ubi = where; quomodo = how."
+  },
+  {
+    "n": 20,
+    "ch": 3,
+    "q": "Solve: duo et sex sunt ___",
+    "opts": [
+      "decem",
+      "octo",
+      "septem",
+      "novem"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "duo et sex sunt octo."
+  },
+  {
+    "n": 21,
+    "ch": 3,
+    "q": "Solve: quattuor et tria sunt ___",
+    "opts": [
+      "novem",
+      "sex",
+      "septem",
+      "octo"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "quattuor et tria sunt septem."
+  },
+  {
+    "n": 22,
+    "ch": 3,
+    "q": "Solve: novem et unum sunt ___",
+    "opts": [
+      "decem",
+      "quinque",
+      "octo",
+      "undecim"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "novem et unum sunt decem."
+  },
+  {
+    "n": 23,
+    "ch": 3,
+    "q": "Solve: unum et duo sunt ___",
+    "opts": [
+      "quinque",
+      "duo",
+      "tria",
+      "quattuor"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "unum et duo sunt tria."
+  },
+  {
+    "n": 24,
+    "ch": 3,
+    "q": "Solve: quinque et quattuor sunt ___",
+    "opts": [
+      "octo",
+      "novem",
+      "decem",
+      "septem"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "quinque et quattuor sunt novem."
+  },
+  {
+    "n": 25,
+    "ch": 3,
+    "q": "Which Latin number is 12?",
+    "opts": [
+      "tredecim",
+      "decem",
+      "undecim",
+      "duodecim"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "12 = duodecim."
+  },
+  {
+    "n": 26,
+    "ch": 3,
+    "q": "Which Latin number is 15?",
+    "opts": [
+      "quinque",
+      "quindecim",
+      "quattuordecim",
+      "sedecim"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "15 = quindecim."
+  },
+  {
+    "n": 27,
+    "ch": 3,
+    "q": "Which Latin number is 16?",
+    "opts": [
+      "sedecim",
+      "septendecim",
+      "quindecim",
+      "sex"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "16 = sedecim."
+  },
+  {
+    "n": 28,
+    "ch": 3,
+    "q": "Which Latin number is 20?",
+    "opts": [
+      "duodecim",
+      "triginta",
+      "decem",
+      "viginti"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "20 = viginti."
+  },
+  {
+    "n": 29,
+    "ch": 4,
+    "q": "Finish the analogy: currit : rapidus :: ambulat : ___",
+    "opts": [
+      "laetus",
+      "lentus",
+      "aqua",
+      "rapidus"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Running is fast (rapidus); walking is slow (lentus)."
+  },
+  {
+    "n": 30,
+    "ch": 4,
+    "q": "Finish the analogy: induit : toga :: bibit : ___",
+    "opts": [
+      "lentus",
+      "toga",
+      "strigil",
+      "aqua"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "He puts on a toga; he drinks water."
+  },
+  {
+    "n": 31,
+    "ch": 4,
+    "q": "Finish the analogy: salve : vale :: salvete : ___",
+    "opts": [
+      "valete",
+      "vale",
+      "salutem",
+      "salve"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Salve/vale are said to one person; salvete/valete to more than one."
+  },
+  {
+    "n": 32,
+    "ch": 4,
+    "q": "Finish the analogy: piscis : in mari :: tabernarius : ___",
+    "opts": [
+      "in via",
+      "in taberna",
+      "in mari",
+      "in silva"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "A fish is in the sea; the shopkeeper is in the shop."
+  },
+  {
+    "n": 33,
+    "ch": 4,
+    "q": "What does \"puer\" mean?",
+    "opts": [
+      "water",
+      "boy",
+      "girl",
+      "father"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "puer = boy."
+  },
+  {
+    "n": 34,
+    "ch": 4,
+    "q": "What does \"silva\" mean?",
+    "opts": [
+      "sea",
+      "road",
+      "forest",
+      "water"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "silva = forest."
+  },
+  {
+    "n": 35,
+    "ch": 4,
+    "q": "What does \"natat\" mean?",
+    "opts": [
+      "swims",
+      "runs",
+      "eats",
+      "drinks"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "natat = swims."
+  },
+  {
+    "n": 36,
+    "ch": 4,
+    "q": "What does \"mercator\" mean?",
+    "opts": [
+      "merchant",
+      "boy",
+      "fish",
+      "father"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "mercator = merchant."
+  },
+  {
+    "n": 37,
+    "ch": 4,
+    "q": "What does \"piscis\" mean?",
+    "opts": [
+      "boy",
+      "water",
+      "sea",
+      "fish"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "piscis = fish."
+  },
+  {
+    "n": 38,
+    "ch": 4,
+    "q": "What does \"lentus\" mean?",
+    "opts": [
+      "fast",
+      "cold",
+      "slow",
+      "happy"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "lentus = slow."
+  },
+  {
+    "n": 39,
+    "ch": 4,
+    "q": "What does \"rapidus\" mean?",
+    "opts": [
+      "fast",
+      "cold",
+      "happy",
+      "slow"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "rapidus = fast."
+  },
+  {
+    "n": 40,
+    "ch": 4,
+    "q": "What does \"oculus\" mean?",
+    "opts": [
+      "ear",
+      "hand",
+      "eye",
+      "toga"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "oculus = eye."
+  },
+  {
+    "n": 41,
+    "ch": 4,
+    "q": "What does \"audit\" mean?",
+    "opts": [
+      "laughs",
+      "eats",
+      "drinks",
+      "hears"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "audit = hears."
+  },
+  {
+    "n": 42,
+    "ch": 4,
+    "q": "What does \"edit\" mean?",
+    "opts": [
+      "hears",
+      "drinks",
+      "runs",
+      "eats"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "edit = eats."
+  },
+  {
+    "n": 43,
+    "ch": 5,
+    "q": "Which Greek letter is \"Ω\"?",
+    "opts": [
+      "omega",
+      "nu",
+      "phi",
+      "gamma"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Ω is omega."
+  },
+  {
+    "n": 44,
+    "ch": 5,
+    "q": "Which Greek letter is \"Φ\"?",
+    "opts": [
+      "nu",
+      "gamma",
+      "phi",
+      "omega"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Φ is phi."
+  },
+  {
+    "n": 45,
+    "ch": 5,
+    "q": "Which Greek letter is \"Γ\"?",
+    "opts": [
+      "phi",
+      "gamma",
+      "omega",
+      "nu"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Γ is gamma."
+  },
+  {
+    "n": 46,
+    "ch": 5,
+    "q": "Which Greek letter is \"Ν\"?",
+    "opts": [
+      "gamma",
+      "nu",
+      "phi",
+      "omega"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Ν is nu."
+  }
+],
+  terms: [
+  {
+    "word": "aestuo",
+    "def": "I am hot"
+  },
+  {
+    "word": "esurio",
+    "def": "I am hungry"
+  },
+  {
+    "word": "aegroto",
+    "def": "I am sick"
+  },
+  {
+    "word": "defessus sum",
+    "def": "I am tired"
+  },
+  {
+    "word": "afficior amore",
+    "def": "I am in love"
+  },
+  {
+    "word": "optime me habeo",
+    "def": "I am doing great"
+  },
+  {
+    "word": "bene me habeo",
+    "def": "I am doing well"
+  },
+  {
+    "word": "male me habeo",
+    "def": "I am doing badly"
+  },
+  {
+    "word": "pessime me habeo",
+    "def": "I am doing very badly"
+  },
+  {
+    "word": "quis",
+    "def": "who"
+  },
+  {
+    "word": "quid",
+    "def": "what"
+  },
+  {
+    "word": "ubi",
+    "def": "where"
+  },
+  {
+    "word": "quomodo",
+    "def": "how"
+  },
+  {
+    "word": "quot",
+    "def": "how many"
+  },
+  {
+    "word": "unus",
+    "def": "1"
+  },
+  {
+    "word": "duo",
+    "def": "2"
+  },
+  {
+    "word": "tres / tria",
+    "def": "3"
+  },
+  {
+    "word": "quattuor",
+    "def": "4"
+  },
+  {
+    "word": "quinque",
+    "def": "5"
+  },
+  {
+    "word": "sex",
+    "def": "6"
+  },
+  {
+    "word": "septem",
+    "def": "7"
+  },
+  {
+    "word": "octo",
+    "def": "8"
+  },
+  {
+    "word": "novem",
+    "def": "9"
+  },
+  {
+    "word": "decem",
+    "def": "10"
+  },
+  {
+    "word": "undecim",
+    "def": "11"
+  },
+  {
+    "word": "duodecim",
+    "def": "12"
+  },
+  {
+    "word": "tredecim",
+    "def": "13"
+  },
+  {
+    "word": "quattuordecim",
+    "def": "14"
+  },
+  {
+    "word": "quindecim",
+    "def": "15"
+  },
+  {
+    "word": "sedecim",
+    "def": "16"
+  },
+  {
+    "word": "viginti",
+    "def": "20"
+  },
+  {
+    "word": "salve / salvete",
+    "def": "hello (to one / to many)"
+  },
+  {
+    "word": "vale / valete",
+    "def": "goodbye (to one / to many)"
+  }
+]
+});
