@@ -395,7 +395,7 @@ STUDY.content.cole.english.unshift({
 STUDY.content.cole.latin = STUDY.content.cole.latin || [];
 STUDY.content.cole.latin.push({
   id: "latin-ch3-practice", unit: "Chapter 3", title: "Chapter 3 practice test", type: "test", generated: true,
-  intro: "Practice questions built from the Latin Ch. 3 sample quiz: emotion words, question words, numbers, analogies and Greek letters.",
+  intro: "Practice questions built from the Latin Ch. 3 sample quiz: emotion words, question words, numbers, analogies and the Greek alphabet.",
   topics: { 1: "Emotion words", 2: "Question words", 3: "Numbers 1-20", 4: "Chapter words and analogies", 5: "Greek letters" },
   questions: [
   {
@@ -982,58 +982,338 @@ STUDY.content.cole.latin.push({
   {
     "n": 43,
     "ch": 5,
-    "q": "Which Greek letter is \"Ω\"?",
+    "q": "Which Greek letter is \"Αα\"?",
     "opts": [
-      "omega",
-      "nu",
-      "phi",
-      "gamma"
+      "tau",
+      "sigma",
+      "alpha",
+      "pi"
     ],
-    "ans": 0,
+    "ans": 2,
     "cole": null,
-    "why": "Ω is omega."
+    "why": "Αα is alpha (sounds like a)."
   },
   {
     "n": 44,
     "ch": 5,
-    "q": "Which Greek letter is \"Φ\"?",
+    "q": "Which Greek letter is \"Ββ\"?",
     "opts": [
-      "nu",
-      "gamma",
+      "eta",
       "phi",
-      "omega"
+      "chi",
+      "beta"
     ],
-    "ans": 2,
+    "ans": 3,
     "cole": null,
-    "why": "Φ is phi."
+    "why": "Ββ is beta (sounds like b)."
   },
   {
     "n": 45,
     "ch": 5,
-    "q": "Which Greek letter is \"Γ\"?",
+    "q": "Which Greek letter is \"Γγ\"?",
     "opts": [
-      "phi",
-      "gamma",
-      "omega",
-      "nu"
+      "tau",
+      "zeta",
+      "delta",
+      "gamma"
     ],
-    "ans": 1,
+    "ans": 3,
     "cole": null,
-    "why": "Γ is gamma."
+    "why": "Γγ is gamma (sounds like g)."
   },
   {
     "n": 46,
     "ch": 5,
-    "q": "Which Greek letter is \"Ν\"?",
+    "q": "Which Greek letter is \"Δδ\"?",
     "opts": [
-      "gamma",
-      "nu",
       "phi",
-      "omega"
+      "delta",
+      "chi",
+      "pi"
     ],
     "ans": 1,
     "cole": null,
-    "why": "Ν is nu."
+    "why": "Δδ is delta (sounds like d)."
+  },
+  {
+    "n": 47,
+    "ch": 5,
+    "q": "Which Greek letter is \"Εε\"?",
+    "opts": [
+      "sigma",
+      "gamma",
+      "beta",
+      "epsilon"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Εε is epsilon (sounds like e)."
+  },
+  {
+    "n": 48,
+    "ch": 5,
+    "q": "Which Greek letter is \"Ζζ\"?",
+    "opts": [
+      "pi",
+      "zeta",
+      "phi",
+      "alpha"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Ζζ is zeta (sounds like dz)."
+  },
+  {
+    "n": 49,
+    "ch": 5,
+    "q": "Which Greek letter is \"Ηη\"?",
+    "opts": [
+      "chi",
+      "eta",
+      "sigma",
+      "iota"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Ηη is eta (sounds like long e)."
+  },
+  {
+    "n": 50,
+    "ch": 5,
+    "q": "Which Greek letter is \"Θθ\"?",
+    "opts": [
+      "pi",
+      "theta",
+      "psi",
+      "gamma"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Θθ is theta (sounds like th)."
+  },
+  {
+    "n": 51,
+    "ch": 5,
+    "q": "Which Greek letter is \"Ιι\"?",
+    "opts": [
+      "iota",
+      "mu",
+      "kappa",
+      "omega"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Ιι is iota (sounds like i)."
+  },
+  {
+    "n": 52,
+    "ch": 5,
+    "q": "Which Greek letter is \"Κκ\"?",
+    "opts": [
+      "gamma",
+      "upsilon",
+      "alpha",
+      "kappa"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Κκ is kappa (sounds like k)."
+  },
+  {
+    "n": 53,
+    "ch": 5,
+    "q": "Which Greek letter is \"Λλ\"?",
+    "opts": [
+      "kappa",
+      "gamma",
+      "xi",
+      "lambda"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Λλ is lambda (sounds like l)."
+  },
+  {
+    "n": 54,
+    "ch": 5,
+    "q": "Which Greek letter is \"Μμ\"?",
+    "opts": [
+      "mu",
+      "eta",
+      "beta",
+      "rho"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Μμ is mu (sounds like m)."
+  },
+  {
+    "n": 55,
+    "ch": 5,
+    "q": "Which Greek letter is \"Νν\"?",
+    "opts": [
+      "nu",
+      "upsilon",
+      "gamma",
+      "omicron"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Νν is nu (sounds like n)."
+  },
+  {
+    "n": 56,
+    "ch": 5,
+    "q": "Which Greek letter is \"Ξξ\"?",
+    "opts": [
+      "kappa",
+      "lambda",
+      "xi",
+      "gamma"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Ξξ is xi (sounds like ks)."
+  },
+  {
+    "n": 57,
+    "ch": 5,
+    "q": "Which Greek letter is \"Οο\"?",
+    "opts": [
+      "delta",
+      "epsilon",
+      "theta",
+      "omicron"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Οο is omicron (sounds like o)."
+  },
+  {
+    "n": 58,
+    "ch": 5,
+    "q": "Which Greek letter is \"Ππ\"?",
+    "opts": [
+      "rho",
+      "pi",
+      "zeta",
+      "omicron"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Ππ is pi (sounds like p)."
+  },
+  {
+    "n": 59,
+    "ch": 5,
+    "q": "Which Greek letter is \"Ρρ\"?",
+    "opts": [
+      "xi",
+      "epsilon",
+      "rho",
+      "chi"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Ρρ is rho (sounds like r)."
+  },
+  {
+    "n": 60,
+    "ch": 5,
+    "q": "Which Greek letter is \"Σσς\"?",
+    "opts": [
+      "sigma",
+      "xi",
+      "alpha",
+      "eta"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Σσς is sigma (sounds like s)."
+  },
+  {
+    "n": 61,
+    "ch": 5,
+    "q": "Which Greek letter is \"Ττ\"?",
+    "opts": [
+      "alpha",
+      "tau",
+      "eta",
+      "zeta"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Ττ is tau (sounds like t)."
+  },
+  {
+    "n": 62,
+    "ch": 5,
+    "q": "Which Greek letter is \"Υυ\"?",
+    "opts": [
+      "epsilon",
+      "upsilon",
+      "beta",
+      "eta"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Υυ is upsilon (sounds like u)."
+  },
+  {
+    "n": 63,
+    "ch": 5,
+    "q": "Which Greek letter is \"Φφ\"?",
+    "opts": [
+      "upsilon",
+      "lambda",
+      "phi",
+      "kappa"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Φφ is phi (sounds like ph)."
+  },
+  {
+    "n": 64,
+    "ch": 5,
+    "q": "Which Greek letter is \"Χχ\"?",
+    "opts": [
+      "eta",
+      "tau",
+      "chi",
+      "gamma"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Χχ is chi (sounds like kh)."
+  },
+  {
+    "n": 65,
+    "ch": 5,
+    "q": "Which Greek letter is \"Ψψ\"?",
+    "opts": [
+      "psi",
+      "omicron",
+      "upsilon",
+      "mu"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Ψψ is psi (sounds like ps)."
+  },
+  {
+    "n": 66,
+    "ch": 5,
+    "q": "Which Greek letter is \"Ωω\"?",
+    "opts": [
+      "nu",
+      "omega",
+      "epsilon",
+      "tau"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Ωω is omega (sounds like long o)."
   }
 ],
   terms: [
@@ -1168,6 +1448,102 @@ STUDY.content.cole.latin.push({
   {
     "word": "vale / valete",
     "def": "goodbye (to one / to many)"
+  },
+  {
+    "word": "Αα",
+    "def": "alpha [a]"
+  },
+  {
+    "word": "Ββ",
+    "def": "beta [b]"
+  },
+  {
+    "word": "Γγ",
+    "def": "gamma [g]"
+  },
+  {
+    "word": "Δδ",
+    "def": "delta [d]"
+  },
+  {
+    "word": "Εε",
+    "def": "epsilon [e]"
+  },
+  {
+    "word": "Ζζ",
+    "def": "zeta [dz]"
+  },
+  {
+    "word": "Ηη",
+    "def": "eta [long e]"
+  },
+  {
+    "word": "Θθ",
+    "def": "theta [th]"
+  },
+  {
+    "word": "Ιι",
+    "def": "iota [i]"
+  },
+  {
+    "word": "Κκ",
+    "def": "kappa [k]"
+  },
+  {
+    "word": "Λλ",
+    "def": "lambda [l]"
+  },
+  {
+    "word": "Μμ",
+    "def": "mu [m]"
+  },
+  {
+    "word": "Νν",
+    "def": "nu [n]"
+  },
+  {
+    "word": "Ξξ",
+    "def": "xi [ks]"
+  },
+  {
+    "word": "Οο",
+    "def": "omicron [o]"
+  },
+  {
+    "word": "Ππ",
+    "def": "pi [p]"
+  },
+  {
+    "word": "Ρρ",
+    "def": "rho [r]"
+  },
+  {
+    "word": "Σσς",
+    "def": "sigma [s]"
+  },
+  {
+    "word": "Ττ",
+    "def": "tau [t]"
+  },
+  {
+    "word": "Υυ",
+    "def": "upsilon [u]"
+  },
+  {
+    "word": "Φφ",
+    "def": "phi [ph]"
+  },
+  {
+    "word": "Χχ",
+    "def": "chi [kh]"
+  },
+  {
+    "word": "Ψψ",
+    "def": "psi [ps]"
+  },
+  {
+    "word": "Ωω",
+    "def": "omega [long o]"
   }
 ]
 });
