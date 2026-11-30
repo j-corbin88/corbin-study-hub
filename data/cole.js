@@ -1314,6 +1314,272 @@ STUDY.content.cole.latin.push({
     "ans": 1,
     "cole": null,
     "why": "Ωω is omega (sounds like long o)."
+  },
+  {
+    "n": 67,
+    "ch": 1,
+    "q": "What does \"bene me habeo\" mean?",
+    "opts": [
+      "I am doing badly",
+      "I am doing well",
+      "I am cold",
+      "I am sick"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "bene me habeo = I am doing well."
+  },
+  {
+    "n": 68,
+    "ch": 1,
+    "q": "What does \"afficior laetitia\" mean?",
+    "opts": [
+      "I am cold",
+      "I am doing great",
+      "I am happy (filled with joy)",
+      "I am in love"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "afficior laetitia = I am happy (filled with joy)."
+  },
+  {
+    "n": 69,
+    "ch": 1,
+    "q": "What does \"afficior tristitia\" mean?",
+    "opts": [
+      "I am angry",
+      "I am sick",
+      "I am sad",
+      "I am hot"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "afficior tristitia = I am sad."
+  },
+  {
+    "n": 70,
+    "ch": 1,
+    "q": "What does \"afficior ira\" mean?",
+    "opts": [
+      "I am sick",
+      "I am happy (filled with joy)",
+      "I am angry",
+      "I am doing badly"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "afficior ira = I am angry."
+  },
+  {
+    "n": 71,
+    "ch": 1,
+    "q": "What does \"afficior timore\" mean?",
+    "opts": [
+      "I am doing badly",
+      "I am angry",
+      "I am afraid",
+      "I am in love"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "afficior timore = I am afraid."
+  },
+  {
+    "n": 72,
+    "ch": 1,
+    "q": "What does \"sitio\" mean?",
+    "opts": [
+      "I am angry",
+      "I am sad",
+      "I am thirsty",
+      "I am doing well"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "sitio = I am thirsty."
+  },
+  {
+    "n": 73,
+    "ch": 1,
+    "q": "What does \"algeo\" mean?",
+    "opts": [
+      "I am afraid",
+      "I am cold",
+      "I am in love",
+      "I am hungry"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "algeo = I am cold."
+  },
+  {
+    "n": 74,
+    "ch": 1,
+    "q": "What does \"me taedet\" mean?",
+    "opts": [
+      "I am sad",
+      "I am relaxed (have free time)",
+      "I am bored",
+      "I am in love"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "me taedet = I am bored."
+  },
+  {
+    "n": 75,
+    "ch": 1,
+    "q": "What does \"otiosus/a sum\" mean?",
+    "opts": [
+      "I am doing badly",
+      "I am angry",
+      "I am relaxed (have free time)",
+      "I am in love"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "otiosus/a sum = I am relaxed (have free time)."
+  },
+  {
+    "n": 76,
+    "ch": 1,
+    "q": "What does \"negotiosus/a sum\" mean?",
+    "opts": [
+      "I am busy",
+      "I am sick",
+      "I am afraid",
+      "I am doing badly"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "negotiosus/a sum = I am busy."
+  },
+  {
+    "n": 77,
+    "ch": 1,
+    "q": "What does \"iocosus/a sum\" mean?",
+    "opts": [
+      "I am funny (joking)",
+      "I am hungry",
+      "I am doing great",
+      "I am calm"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "iocosus/a sum = I am funny (joking)."
+  },
+  {
+    "n": 78,
+    "ch": 1,
+    "q": "What does \"aequo animo sum\" mean?",
+    "opts": [
+      "I am sad",
+      "I am doing well",
+      "I am calm",
+      "I am thirsty"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "aequo animo sum = I am calm."
+  },
+  {
+    "n": 79,
+    "ch": 1,
+    "q": "How do you say \"she is hungry\" (answering \"Quomodo se habet?\")?",
+    "opts": [
+      "esurio",
+      "alget",
+      "sitit",
+      "esurit"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "For he or she, the verb ends in -t: esurit."
+  },
+  {
+    "n": 80,
+    "ch": 1,
+    "q": "How do you say \"he is thirsty\"?",
+    "opts": [
+      "sitio",
+      "sitit",
+      "aestuat",
+      "esurit"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "sitio (I) becomes sitit (he/she)."
+  },
+  {
+    "n": 81,
+    "ch": 1,
+    "q": "How do you say \"he is cold\"?",
+    "opts": [
+      "sitit",
+      "alget",
+      "aestuat",
+      "algeo"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "algeo (I) becomes alget (he/she)."
+  },
+  {
+    "n": 82,
+    "ch": 1,
+    "q": "How do you say \"she is hot\"?",
+    "opts": [
+      "aestuat",
+      "esurit",
+      "aestuo",
+      "alget"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "aestuo (I) becomes aestuat (he/she)."
+  },
+  {
+    "n": 83,
+    "ch": 1,
+    "q": "How do you say \"he is doing great\"?",
+    "opts": [
+      "optime me habeo",
+      "optime te habes",
+      "optime se habet",
+      "male se habet"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "me habeo (I) becomes se habet (he/she)."
+  },
+  {
+    "n": 84,
+    "ch": 1,
+    "q": "How do you say \"she is angry\"?",
+    "opts": [
+      "afficior amore",
+      "afficitur timore",
+      "afficitur ira",
+      "afficior ira"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "afficior (I) becomes afficitur (he/she)."
+  },
+  {
+    "n": 85,
+    "ch": 1,
+    "q": "Which sentence asks about one OTHER person: \"How is he doing?\"",
+    "opts": [
+      "Quomodo me habeo?",
+      "Quomodo se habet?",
+      "Quomodo te habes?",
+      "Quot animalia sunt?"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "te habes = you; se habet = he/she."
   }
 ],
   terms: [
@@ -1544,6 +1810,58 @@ STUDY.content.cole.latin.push({
   {
     "word": "Ωω",
     "def": "omega [long o]"
+  },
+  {
+    "word": "bene me habeo",
+    "def": "I am doing well"
+  },
+  {
+    "word": "afficior laetitia",
+    "def": "I am happy (filled with joy)"
+  },
+  {
+    "word": "afficior tristitia",
+    "def": "I am sad"
+  },
+  {
+    "word": "afficior ira",
+    "def": "I am angry"
+  },
+  {
+    "word": "afficior timore",
+    "def": "I am afraid"
+  },
+  {
+    "word": "sitio",
+    "def": "I am thirsty"
+  },
+  {
+    "word": "algeo",
+    "def": "I am cold"
+  },
+  {
+    "word": "me taedet",
+    "def": "I am bored"
+  },
+  {
+    "word": "otiosus/a sum",
+    "def": "I am relaxed (have free time)"
+  },
+  {
+    "word": "negotiosus/a sum",
+    "def": "I am busy"
+  },
+  {
+    "word": "iocosus/a sum",
+    "def": "I am funny (joking)"
+  },
+  {
+    "word": "aequo animo sum",
+    "def": "I am calm"
+  },
+  {
+    "word": "Quomodo se habet?",
+    "def": "How is he/she doing?"
   }
 ]
 });
