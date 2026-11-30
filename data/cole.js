@@ -395,8 +395,8 @@ STUDY.content.cole.english.unshift({
 STUDY.content.cole.latin = STUDY.content.cole.latin || [];
 STUDY.content.cole.latin.push({
   id: "latin-ch3-practice", unit: "Chapter 3", title: "Chapter 3 practice test", type: "test", generated: true,
-  intro: "Practice questions built from the Latin Ch. 3 sample quiz: emotion words, question words, numbers, analogies and the Greek alphabet.",
-  topics: { 1: "Emotion words", 2: "Question words", 3: "Numbers 1-20", 4: "Chapter words and analogies", 5: "Greek letters" },
+  intro: "Practice questions built from the Latin Ch. 3 sample quiz: emotion words, question words, numbers, analogies, the Greek alphabet and Greek numbers.",
+  topics: { 1: "Emotion words", 2: "Question words", 3: "Numbers 1-20", 4: "Chapter words and analogies", 5: "Greek letters", 6: "Greek numbers 1-10" },
   questions: [
   {
     "n": 1,
@@ -1580,6 +1580,356 @@ STUDY.content.cole.latin.push({
     "ans": 1,
     "cole": null,
     "why": "te habes = you; se habet = he/she."
+  },
+  {
+    "n": 86,
+    "ch": 3,
+    "q": "Which Latin number is 17?",
+    "opts": [
+      "duodeviginti",
+      "septendecim",
+      "tredecim",
+      "quattuordecim"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "17 = XVII = septendecim."
+  },
+  {
+    "n": 87,
+    "ch": 3,
+    "q": "Which Latin number is 18?",
+    "opts": [
+      "duodeviginti",
+      "sedecim",
+      "viginti",
+      "undeviginti"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "18 = XVIII = duodeviginti."
+  },
+  {
+    "n": 88,
+    "ch": 3,
+    "q": "Which Latin number is 19?",
+    "opts": [
+      "undeviginti",
+      "duodecim",
+      "quattuordecim",
+      "quindecim"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "19 = XIX = undeviginti."
+  },
+  {
+    "n": 89,
+    "ch": 3,
+    "q": "What does XI equal in Latin?",
+    "opts": [
+      "undeviginti",
+      "undecim",
+      "duodecim",
+      "duodeviginti"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "XI = 11 = undecim."
+  },
+  {
+    "n": 90,
+    "ch": 3,
+    "q": "What does XIII equal in Latin?",
+    "opts": [
+      "duodecim",
+      "quattuordecim",
+      "tredecim",
+      "undecim"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "XIII = 13 = tredecim."
+  },
+  {
+    "n": 91,
+    "ch": 3,
+    "q": "What does XIV equal in Latin?",
+    "opts": [
+      "viginti",
+      "septendecim",
+      "quattuordecim",
+      "duodecim"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "XIV = 14 = quattuordecim."
+  },
+  {
+    "n": 92,
+    "ch": 3,
+    "q": "What does XIX equal in Latin?",
+    "opts": [
+      "undeviginti",
+      "sedecim",
+      "tredecim",
+      "undecim"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "XIX = 19 = undeviginti."
+  },
+  {
+    "n": 93,
+    "ch": 3,
+    "q": "What is quattuordecim as a number?",
+    "opts": [
+      "4",
+      "40",
+      "14",
+      "15"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "quattuor (4) + decim (10) = 14."
+  },
+  {
+    "n": 94,
+    "ch": 3,
+    "q": "What is duodeviginti as a number?",
+    "opts": [
+      "28",
+      "22",
+      "12",
+      "18"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "duo-de-viginti = two from twenty = 18."
+  },
+  {
+    "n": 95,
+    "ch": 3,
+    "q": "What is undeviginti as a number?",
+    "opts": [
+      "11",
+      "21",
+      "91",
+      "19"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "un-de-viginti = one from twenty = 19."
+  },
+  {
+    "n": 96,
+    "ch": 6,
+    "q": "What is the Greek (graece) word for 1 (unum)?",
+    "opts": [
+      "δύο",
+      "ἑπτά",
+      "τρία",
+      "ἕν"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "1 = unum / unus in Latin = ἕν (hen) in Greek."
+  },
+  {
+    "n": 97,
+    "ch": 6,
+    "q": "What is the Greek (graece) word for 2 (duo)?",
+    "opts": [
+      "δύο",
+      "ὀκτώ",
+      "πέντε",
+      "ἑπτά"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "2 = duo in Latin = δύο (dyo) in Greek."
+  },
+  {
+    "n": 98,
+    "ch": 6,
+    "q": "What is the Greek (graece) word for 3 (tria)?",
+    "opts": [
+      "τρία",
+      "ἐννέα",
+      "ὀκτώ",
+      "δέκα"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "3 = tria / tres in Latin = τρία (tria) in Greek."
+  },
+  {
+    "n": 99,
+    "ch": 6,
+    "q": "What is the Greek (graece) word for 4 (quattuor)?",
+    "opts": [
+      "ἕν",
+      "ἐννέα",
+      "ἕξ",
+      "τέτταρα"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "4 = quattuor in Latin = τέτταρα (tettara) in Greek."
+  },
+  {
+    "n": 100,
+    "ch": 6,
+    "q": "What is the Greek (graece) word for 5 (quinque)?",
+    "opts": [
+      "ἑπτά",
+      "ἕν",
+      "πέντε",
+      "ὀκτώ"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "5 = quinque in Latin = πέντε (pente) in Greek."
+  },
+  {
+    "n": 101,
+    "ch": 6,
+    "q": "What is the Greek (graece) word for 6 (sex)?",
+    "opts": [
+      "ἑπτά",
+      "τρία",
+      "ἕξ",
+      "τέτταρα"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "6 = sex in Latin = ἕξ (hex) in Greek."
+  },
+  {
+    "n": 102,
+    "ch": 6,
+    "q": "What is the Greek (graece) word for 7 (septem)?",
+    "opts": [
+      "ἑπτά",
+      "πέντε",
+      "ἐννέα",
+      "τρία"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "7 = septem in Latin = ἑπτά (hepta) in Greek."
+  },
+  {
+    "n": 103,
+    "ch": 6,
+    "q": "What is the Greek (graece) word for 8 (octo)?",
+    "opts": [
+      "ἐννέα",
+      "ὀκτώ",
+      "πέντε",
+      "δέκα"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "8 = octo in Latin = ὀκτώ (okto) in Greek."
+  },
+  {
+    "n": 104,
+    "ch": 6,
+    "q": "What is the Greek (graece) word for 9 (novem)?",
+    "opts": [
+      "ἑπτά",
+      "δέκα",
+      "ἐννέα",
+      "ἕξ"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "9 = novem in Latin = ἐννέα (ennea) in Greek."
+  },
+  {
+    "n": 105,
+    "ch": 6,
+    "q": "What is the Greek (graece) word for 10 (decem)?",
+    "opts": [
+      "τρία",
+      "δέκα",
+      "πέντε",
+      "ἕξ"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "10 = decem in Latin = δέκα (deka) in Greek."
+  },
+  {
+    "n": 106,
+    "ch": 6,
+    "q": "The Greek number ἕν means:",
+    "opts": [
+      "1",
+      "7",
+      "5",
+      "8"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "ἕν (hen) = 1."
+  },
+  {
+    "n": 107,
+    "ch": 6,
+    "q": "The Greek number τρία means:",
+    "opts": [
+      "1",
+      "10",
+      "8",
+      "3"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "τρία (tria) = 3."
+  },
+  {
+    "n": 108,
+    "ch": 6,
+    "q": "The Greek number πέντε means:",
+    "opts": [
+      "2",
+      "8",
+      "6",
+      "5"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "πέντε (pente) = 5."
+  },
+  {
+    "n": 109,
+    "ch": 6,
+    "q": "The Greek number ἑπτά means:",
+    "opts": [
+      "4",
+      "10",
+      "2",
+      "7"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "ἑπτά (hepta) = 7."
+  },
+  {
+    "n": 110,
+    "ch": 6,
+    "q": "The Greek number ἐννέα means:",
+    "opts": [
+      "6",
+      "9",
+      "1",
+      "7"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "ἐννέα (ennea) = 9."
   }
 ],
   terms: [
@@ -1862,6 +2212,58 @@ STUDY.content.cole.latin.push({
   {
     "word": "Quomodo se habet?",
     "def": "How is he/she doing?"
+  },
+  {
+    "word": "septendecim",
+    "def": "17 (XVII)"
+  },
+  {
+    "word": "duodeviginti",
+    "def": "18 (XVIII)"
+  },
+  {
+    "word": "undeviginti",
+    "def": "19 (XIX)"
+  },
+  {
+    "word": "ἕν",
+    "def": "1 in Greek (hen); Latin unum / unus"
+  },
+  {
+    "word": "δύο",
+    "def": "2 in Greek (dyo); Latin duo"
+  },
+  {
+    "word": "τρία",
+    "def": "3 in Greek (tria); Latin tria / tres"
+  },
+  {
+    "word": "τέτταρα",
+    "def": "4 in Greek (tettara); Latin quattuor"
+  },
+  {
+    "word": "πέντε",
+    "def": "5 in Greek (pente); Latin quinque"
+  },
+  {
+    "word": "ἕξ",
+    "def": "6 in Greek (hex); Latin sex"
+  },
+  {
+    "word": "ἑπτά",
+    "def": "7 in Greek (hepta); Latin septem"
+  },
+  {
+    "word": "ὀκτώ",
+    "def": "8 in Greek (okto); Latin octo"
+  },
+  {
+    "word": "ἐννέα",
+    "def": "9 in Greek (ennea); Latin novem"
+  },
+  {
+    "word": "δέκα",
+    "def": "10 in Greek (deka); Latin decem"
   }
 ]
 });
