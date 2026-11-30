@@ -396,7 +396,7 @@ STUDY.content.cole.latin = STUDY.content.cole.latin || [];
 STUDY.content.cole.latin.push({
   id: "latin-ch3-practice", unit: "Chapter 3", title: "Chapter 3 practice test", type: "test", generated: true,
   intro: "Practice questions built from the Latin Ch. 3 sample quiz: emotion words, question words, numbers, analogies, the Greek alphabet and Greek numbers.",
-  topics: { 1: "Emotion words", 2: "Question words", 3: "Numbers 1-20", 4: "Chapter words and analogies", 5: "Greek letters", 6: "Greek numbers 1-10", 7: "Place words" },
+  topics: { 1: "Emotion words", 2: "Question words", 3: "Numbers 1-20", 4: "Chapter words and analogies", 5: "Greek letters", 6: "Greek numbers 1-10", 7: "Place words", 8: "Stories 1-4 words" },
   questions: [
   {
     "n": 1,
@@ -2154,6 +2154,314 @@ STUDY.content.cole.latin.push({
     "ans": 0,
     "cole": null,
     "why": "ubi = where; versatur = he/she is located."
+  },
+  {
+    "n": 127,
+    "ch": 8,
+    "q": "What does \"victor\" mean?",
+    "opts": [
+      "wins",
+      "water (as an object)",
+      "winner",
+      "changing room"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "victor = winner."
+  },
+  {
+    "n": 128,
+    "ch": 8,
+    "q": "What does \"vetus\" mean?",
+    "opts": [
+      "old",
+      "big",
+      "wins",
+      "hooray!"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "vetus = old."
+  },
+  {
+    "n": 129,
+    "ch": 8,
+    "q": "What does \"fessus\" mean?",
+    "opts": [
+      "tired",
+      "oh no! / alas!",
+      "water",
+      "fast"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "fessus = tired."
+  },
+  {
+    "n": 130,
+    "ch": 8,
+    "q": "What does \"vincit\" mean?",
+    "opts": [
+      "slow",
+      "old",
+      "son",
+      "wins"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "vincit = wins."
+  },
+  {
+    "n": 131,
+    "ch": 8,
+    "q": "What does \"insilit\" mean?",
+    "opts": [
+      "walks",
+      "cold bath room",
+      "father",
+      "jumps in"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "insilit = jumps in."
+  },
+  {
+    "n": 132,
+    "ch": 8,
+    "q": "What does \"aquam\" mean?",
+    "opts": [
+      "runs",
+      "fast",
+      "water (as an object)",
+      "tired"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "aquam = water (as an object)."
+  },
+  {
+    "n": 133,
+    "ch": 8,
+    "q": "What does \"frigida\" mean?",
+    "opts": [
+      "runs",
+      "big",
+      "cold",
+      "water (as an object)"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "frigida = cold."
+  },
+  {
+    "n": 134,
+    "ch": 8,
+    "q": "What does \"apodyterium\" mean?",
+    "opts": [
+      "runs",
+      "changing room",
+      "small",
+      "big"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "apodyterium = changing room."
+  },
+  {
+    "n": 135,
+    "ch": 8,
+    "q": "What does \"frigidarium\" mean?",
+    "opts": [
+      "walks",
+      "water (as an object)",
+      "cold bath room",
+      "changing room"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "frigidarium = cold bath room."
+  },
+  {
+    "n": 136,
+    "ch": 8,
+    "q": "What does \"filius\" mean?",
+    "opts": [
+      "water (as an object)",
+      "son",
+      "walks",
+      "slow"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "filius = son."
+  },
+  {
+    "n": 137,
+    "ch": 8,
+    "q": "What does \"magnus\" mean?",
+    "opts": [
+      "laughs",
+      "father",
+      "runs",
+      "big"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "magnus = big."
+  },
+  {
+    "n": 138,
+    "ch": 8,
+    "q": "What does \"parvus\" mean?",
+    "opts": [
+      "small",
+      "water",
+      "cold bath room",
+      "old"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "parvus = small."
+  },
+  {
+    "n": 139,
+    "ch": 8,
+    "q": "What does \"euge\" mean?",
+    "opts": [
+      "hooray!",
+      "tired",
+      "jumps in",
+      "runs"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "euge = hooray!."
+  },
+  {
+    "n": 140,
+    "ch": 8,
+    "q": "What does \"eheu\" mean?",
+    "opts": [
+      "cold bath room",
+      "tired",
+      "oh no! / alas!",
+      "laughs"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "eheu = oh no! / alas!."
+  },
+  {
+    "n": 141,
+    "ch": 8,
+    "q": "What does \"currit\" mean?",
+    "opts": [
+      "hooray!",
+      "runs",
+      "changing room",
+      "slow"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "currit = runs."
+  },
+  {
+    "n": 142,
+    "ch": 8,
+    "q": "What does \"ambulat\" mean?",
+    "opts": [
+      "walks",
+      "old",
+      "cold bath room",
+      "water"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "ambulat = walks."
+  },
+  {
+    "n": 143,
+    "ch": 8,
+    "q": "What does \"ridet\" mean?",
+    "opts": [
+      "big",
+      "oh no! / alas!",
+      "small",
+      "laughs"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "ridet = laughs."
+  },
+  {
+    "n": 144,
+    "ch": 8,
+    "q": "What does \"rapidus\" mean?",
+    "opts": [
+      "fast",
+      "cold",
+      "walks",
+      "big"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "rapidus = fast."
+  },
+  {
+    "n": 145,
+    "ch": 8,
+    "q": "What does \"lentus\" mean?",
+    "opts": [
+      "laughs",
+      "hooray!",
+      "slow",
+      "cold bath room"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "lentus = slow."
+  },
+  {
+    "n": 146,
+    "ch": 8,
+    "q": "What does \"pater\" mean?",
+    "opts": [
+      "father",
+      "cold",
+      "water (as an object)",
+      "fast"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "pater = father."
+  },
+  {
+    "n": 147,
+    "ch": 8,
+    "q": "What does \"palaestra\" mean?",
+    "opts": [
+      "fast",
+      "winner",
+      "old",
+      "wrestling ground (gym)"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "palaestra = wrestling ground (gym)."
+  },
+  {
+    "n": 148,
+    "ch": 8,
+    "q": "What does \"aqua\" mean?",
+    "opts": [
+      "walks",
+      "water (as an object)",
+      "water",
+      "cold"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "aqua = water."
   }
 ],
   terms: [
@@ -2528,6 +2836,98 @@ STUDY.content.cole.latin.push({
   {
     "word": "Ubi versatur?",
     "def": "Where is he/she?"
+  },
+  {
+    "word": "victor",
+    "def": "winner"
+  },
+  {
+    "word": "vetus",
+    "def": "old"
+  },
+  {
+    "word": "fessus",
+    "def": "tired"
+  },
+  {
+    "word": "vincit",
+    "def": "wins"
+  },
+  {
+    "word": "insilit",
+    "def": "jumps in"
+  },
+  {
+    "word": "aquam",
+    "def": "water (as an object)"
+  },
+  {
+    "word": "frigida",
+    "def": "cold"
+  },
+  {
+    "word": "apodyterium",
+    "def": "changing room"
+  },
+  {
+    "word": "frigidarium",
+    "def": "cold bath room"
+  },
+  {
+    "word": "filius",
+    "def": "son"
+  },
+  {
+    "word": "magnus",
+    "def": "big"
+  },
+  {
+    "word": "parvus",
+    "def": "small"
+  },
+  {
+    "word": "euge",
+    "def": "hooray!"
+  },
+  {
+    "word": "eheu",
+    "def": "oh no! / alas!"
+  },
+  {
+    "word": "currit",
+    "def": "runs"
+  },
+  {
+    "word": "ambulat",
+    "def": "walks"
+  },
+  {
+    "word": "ridet",
+    "def": "laughs"
+  },
+  {
+    "word": "rapidus",
+    "def": "fast"
+  },
+  {
+    "word": "lentus",
+    "def": "slow"
+  },
+  {
+    "word": "pater",
+    "def": "father"
+  },
+  {
+    "word": "palaestra",
+    "def": "wrestling ground (gym)"
+  },
+  {
+    "word": "aqua",
+    "def": "water"
+  },
+  {
+    "word": "Dana, Marcus, Silvia, Balbus, Cara",
+    "def": "the people (characters) in stories 1-4"
   }
 ]
 });
