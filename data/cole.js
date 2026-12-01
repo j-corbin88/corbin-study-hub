@@ -3036,3 +3036,1035 @@ STUDY.content.cole.latin.push({
   }
 ]
 });
+
+// English: Unit 3 Nouns and Pronouns (3.1-3.5) practice test. Test Thu Dec 3.
+STUDY.content.cole.english.push({
+  id: "nouns-pronouns-unit-3", type: "test", generated: true, unit: "Unit 3", title: "Nouns and pronouns practice test",
+  intro: "Practice questions made from Cole's Unit 3 notes and classwork (3.1 nouns, 3.2 noun jobs, 3.3 pronouns, 3.4 pronoun usage, 3.5 other pronouns).",
+  topics: { 1: "What is a noun?", 2: "What nouns do (S, DO, IO, SC)", 3: "Pronouns and antecedents", 4: "Using the right pronoun", 5: "Other types of pronouns" },
+  questions: [
+  {
+    "n": 1,
+    "ch": 1,
+    "q": "A noun names a...",
+    "opts": [
+      "word that joins two sentences",
+      "person, place, thing, or idea",
+      "action, state, or event",
+      "word that describes"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "A noun names a person, place, thing, or idea."
+  },
+  {
+    "n": 2,
+    "ch": 1,
+    "q": "Which of these is a proper noun?",
+    "opts": [
+      "hamburger",
+      "teacher",
+      "Loyola Blakefield",
+      "school"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Proper nouns name a specific person, place, or thing and use a capital letter."
+  },
+  {
+    "n": 3,
+    "ch": 1,
+    "q": "Which of these is a common noun?",
+    "opts": [
+      "Diego",
+      "hamburger",
+      "Big Mac",
+      "Towson"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Common nouns are general and lowercase. Big Mac is a specific name (proper)."
+  },
+  {
+    "n": 4,
+    "ch": 1,
+    "q": "Which of these is a noun that names an idea?",
+    "opts": [
+      "fields",
+      "freedom",
+      "textbook",
+      "pickle"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Ideas: love, democracy, hunger, anger, freedom."
+  },
+  {
+    "n": 5,
+    "ch": 1,
+    "q": "Which noun names a place?",
+    "opts": [
+      "priest",
+      "pickle",
+      "Antarctica",
+      "anger"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Antarctica is a place (proper noun)."
+  },
+  {
+    "n": 6,
+    "ch": 1,
+    "q": "Which noun names a person?",
+    "opts": [
+      "democracy",
+      "shirt",
+      "Saint Ignatius",
+      "Towson"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Saint Ignatius is a person (proper noun)."
+  },
+  {
+    "n": 7,
+    "ch": 1,
+    "q": "Which word is a noun in: \"Loyola offers many different sports and fun clubs for its students.\"?",
+    "opts": [
+      "clubs",
+      "many",
+      "different",
+      "offers"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Nouns here: Loyola, sports, clubs, students."
+  },
+  {
+    "n": 8,
+    "ch": 1,
+    "q": "How many nouns are in: \"Loyola offers many different sports and fun clubs for its students.\"?",
+    "opts": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Loyola, sports, clubs, students."
+  },
+  {
+    "n": 9,
+    "ch": 1,
+    "q": "Which word is NOT a noun in: \"That club makes the book which captures a year in the history of the school.\"?",
+    "opts": [
+      "club",
+      "book",
+      "captures",
+      "history"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Captures is a verb. Nouns: club, book, year, history, school."
+  },
+  {
+    "n": 10,
+    "ch": 1,
+    "q": "Which word is a noun in: \"The players on the squash team enjoy an indoor sport that uses rackets.\"?",
+    "opts": [
+      "uses",
+      "indoor",
+      "rackets",
+      "enjoy"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Nouns: players, squash, team, sport, rackets."
+  },
+  {
+    "n": 11,
+    "ch": 1,
+    "q": "In \"Members of the soccer team dominate their opponents on the field,\" which is a noun?",
+    "opts": [
+      "opponents",
+      "on",
+      "their",
+      "dominate"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Nouns: Members, soccer, team, opponents, field."
+  },
+  {
+    "n": 12,
+    "ch": 1,
+    "q": "In \"On Hargaaden, the athletes on the lacrosse team squash their adversaries,\" which is a noun?",
+    "opts": [
+      "squash",
+      "their",
+      "on",
+      "adversaries"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Squash here is a verb (to crush). Nouns: Hargaaden, athletes, lacrosse, team, adversaries."
+  },
+  {
+    "n": 13,
+    "ch": 1,
+    "q": "Which word is a proper noun in: \"At Thanksgiving, the mighty Dons battle against the Cardinals at the big game.\"?",
+    "opts": [
+      "mighty",
+      "big",
+      "Cardinals",
+      "battle"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Thanksgiving, Dons and Cardinals are proper nouns; game is common."
+  },
+  {
+    "n": 14,
+    "ch": 2,
+    "q": "A noun that does the action of the sentence is the...",
+    "opts": [
+      "direct object",
+      "indirect object",
+      "subject",
+      "subject complement"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "The subject does the action."
+  },
+  {
+    "n": 15,
+    "ch": 2,
+    "q": "A noun that receives the action of the verb is the...",
+    "opts": [
+      "subject complement",
+      "direct object",
+      "subject",
+      "indirect object"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "The direct object receives the action."
+  },
+  {
+    "n": 16,
+    "ch": 2,
+    "q": "A noun that tells to whom or for whom the action is done is the...",
+    "opts": [
+      "subject",
+      "indirect object",
+      "subject complement",
+      "direct object"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "The indirect object tells to/for whom."
+  },
+  {
+    "n": 17,
+    "ch": 2,
+    "q": "A noun that follows a linking verb (like is or are) and renames the subject is the...",
+    "opts": [
+      "direct object",
+      "subject complement",
+      "indirect object",
+      "subject"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "A subject complement follows a linking verb."
+  },
+  {
+    "n": 18,
+    "ch": 2,
+    "q": "In \"Mr. Ciattei ordered a peppermint milkshake for dessert,\" what is \"peppermint milkshake\"?",
+    "opts": [
+      "direct object",
+      "subject complement",
+      "indirect object",
+      "subject"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "It receives the action of ordered."
+  },
+  {
+    "n": 19,
+    "ch": 2,
+    "q": "In \"The Ravens are the worst team in the AFC North,\" what is \"team\"?",
+    "opts": [
+      "subject",
+      "subject complement",
+      "direct object",
+      "indirect object"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Are is a linking verb; team renames Ravens."
+  },
+  {
+    "n": 20,
+    "ch": 2,
+    "q": "In \"Timmy Peppermint chose the Dons over that other school,\" what is \"Timmy Peppermint\"?",
+    "opts": [
+      "direct object",
+      "indirect object",
+      "subject",
+      "subject complement"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "He does the choosing."
+  },
+  {
+    "n": 21,
+    "ch": 2,
+    "q": "In \"Auggie and Cameron mailed Santa their Christmas letters,\" what is \"Santa\"?",
+    "opts": [
+      "direct object",
+      "subject complement",
+      "subject",
+      "indirect object"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Santa is who the letters were mailed to."
+  },
+  {
+    "n": 22,
+    "ch": 2,
+    "q": "In \"The two best characters in Charlie Brown are Snoopy and Woodstock,\" what are \"Snoopy and Woodstock\"?",
+    "opts": [
+      "indirect object",
+      "subject complement",
+      "subject",
+      "direct object"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Are is a linking verb; they rename the characters."
+  },
+  {
+    "n": 23,
+    "ch": 2,
+    "q": "In \"Mac Jones threw two touchdown passes,\" what is \"touchdown passes\"?",
+    "opts": [
+      "direct object",
+      "subject",
+      "subject complement",
+      "indirect object"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "They receive the action of threw."
+  },
+  {
+    "n": 24,
+    "ch": 2,
+    "q": "In \"Mr. Ciattei ordered his wife Yellowcard and Simple Plan tickets,\" what is \"wife\"?",
+    "opts": [
+      "subject complement",
+      "subject",
+      "direct object",
+      "indirect object"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "The tickets were ordered for his wife."
+  },
+  {
+    "n": 25,
+    "ch": 2,
+    "q": "In \"Mr. Ciattei bought eggnog at the grocery store,\" what is \"eggnog\"?",
+    "opts": [
+      "indirect object",
+      "subject",
+      "subject complement",
+      "direct object"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Eggnog receives the action of bought."
+  },
+  {
+    "n": 26,
+    "ch": 2,
+    "q": "In \"The people's tight end, George Kittle, made an incredible catch,\" what is \"George Kittle\"?",
+    "opts": [
+      "indirect object",
+      "direct object",
+      "subject complement",
+      "subject"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "George Kittle made the catch."
+  },
+  {
+    "n": 27,
+    "ch": 2,
+    "q": "In \"A Garfield Christmas is my favorite Christmas cartoon,\" what is \"A Garfield Christmas\"?",
+    "opts": [
+      "subject complement",
+      "subject",
+      "direct object",
+      "indirect object"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "It comes before the verb is and is what the sentence is about."
+  },
+  {
+    "n": 28,
+    "ch": 3,
+    "q": "A pronoun is a word that...",
+    "opts": [
+      "describes a noun",
+      "joins two sentences",
+      "names an action",
+      "takes the place of a noun"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Pronouns replace nouns to reduce repetition."
+  },
+  {
+    "n": 29,
+    "ch": 3,
+    "q": "The word a pronoun replaces is called its...",
+    "opts": [
+      "subject",
+      "object",
+      "complement",
+      "antecedent"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "The antecedent comes first, and the pronoun must match it in number and gender."
+  },
+  {
+    "n": 30,
+    "ch": 3,
+    "q": "Which of these is a subject-form pronoun?",
+    "opts": [
+      "us",
+      "him",
+      "they",
+      "them"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Subject forms: I, you, he/she/it, we, they."
+  },
+  {
+    "n": 31,
+    "ch": 3,
+    "q": "Which of these is an object-form pronoun?",
+    "opts": [
+      "she",
+      "we",
+      "they",
+      "them"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Object forms: me, you, him/her/it, us, them."
+  },
+  {
+    "n": 32,
+    "ch": 3,
+    "q": "What is the object form of \"we\"?",
+    "opts": [
+      "our",
+      "them",
+      "me",
+      "us"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "We (subject) becomes us (object)."
+  },
+  {
+    "n": 33,
+    "ch": 3,
+    "q": "What is the subject form of \"him\"?",
+    "opts": [
+      "his",
+      "it",
+      "he",
+      "them"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Him (object) is he (subject)."
+  },
+  {
+    "n": 34,
+    "ch": 3,
+    "q": "Fill in: \"Diego and his friends are hoping that ___ can one day start a jousting team.\"",
+    "opts": [
+      "we",
+      "he",
+      "they",
+      "them"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Plural, subject form: they."
+  },
+  {
+    "n": 35,
+    "ch": 3,
+    "q": "Fill in: \"Jousting is the Maryland state sport, but ___ is not offered at Loyola.\"",
+    "opts": [
+      "they",
+      "he",
+      "them",
+      "it"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Jousting is a thing, singular: it."
+  },
+  {
+    "n": 36,
+    "ch": 3,
+    "q": "A pronoun must match its antecedent in...",
+    "opts": [
+      "number and gender",
+      "length and spelling",
+      "tense and mood",
+      "subject and verb"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Pronouns match their antecedents in number and gender."
+  },
+  {
+    "n": 37,
+    "ch": 4,
+    "q": "When a pronoun is a subject or subject complement, you use the...",
+    "opts": [
+      "subject form",
+      "object form",
+      "possessive form",
+      "reflexive form"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Subject and subject complement take the subject form."
+  },
+  {
+    "n": 38,
+    "ch": 4,
+    "q": "When a pronoun is a direct or indirect object, you use the...",
+    "opts": [
+      "reflexive form",
+      "possessive form",
+      "subject form",
+      "object form"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Direct and indirect objects take the object form."
+  },
+  {
+    "n": 39,
+    "ch": 4,
+    "q": "Fill in: \"Timmy Peppermint passed his exam, and ___ will join our 6th grade in January.\"",
+    "opts": [
+      "he",
+      "him",
+      "them",
+      "his"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Subject of will join: he."
+  },
+  {
+    "n": 40,
+    "ch": 4,
+    "q": "Fill in: \"The 6th grade class was excited to welcome ___ (Timmy).\"",
+    "opts": [
+      "they",
+      "him",
+      "he",
+      "his"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Direct object: him."
+  },
+  {
+    "n": 41,
+    "ch": 4,
+    "q": "Fill in: \"Timmy thought, 'It will be ___ who asks Mary to the dance!'\"",
+    "opts": [
+      "them",
+      "him",
+      "his",
+      "he"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Subject complement after a linking verb: he."
+  },
+  {
+    "n": 42,
+    "ch": 4,
+    "q": "Fill in: \"Cameron walked up to Mrs. Claus and gave ___ a big hug.\"",
+    "opts": [
+      "she",
+      "hers",
+      "they",
+      "her"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Indirect object: her."
+  },
+  {
+    "n": 43,
+    "ch": 4,
+    "q": "Fill in: \"Mrs. Claus saw how cute Cameron was, and ___ gave him a candy cane.\"",
+    "opts": [
+      "they",
+      "hers",
+      "she",
+      "her"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Subject: she."
+  },
+  {
+    "n": 44,
+    "ch": 4,
+    "q": "Fill in: \"Cameron asked Auggie to play trains, and together ___ wrote letters to Santa.\"",
+    "opts": [
+      "them",
+      "he",
+      "us",
+      "they"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Subject, plural: they."
+  },
+  {
+    "n": 45,
+    "ch": 4,
+    "q": "Fill in: \"The Terps fans watched ___ (the Terps) defeat Alcorn State.\"",
+    "opts": [
+      "we",
+      "him",
+      "they",
+      "them"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Direct object, plural: them."
+  },
+  {
+    "n": 46,
+    "ch": 4,
+    "q": "Fill in: \"Clayton told Mr. Ciattei, 'It shall be ___ (the Terps and their fans) who get our first signature win.'\"",
+    "opts": [
+      "they",
+      "us",
+      "them",
+      "we"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Subject complement after a linking verb: we."
+  },
+  {
+    "n": 47,
+    "ch": 4,
+    "q": "Fill in: \"Cameron had a grilled cheese sandwich and finished ___ before bed.\"",
+    "opts": [
+      "it",
+      "them",
+      "he",
+      "they"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Direct object of finished: it."
+  },
+  {
+    "n": 48,
+    "ch": 4,
+    "q": "In \"Timmy Peppermint likes basketball, so Jimmy O. threw him the perfect assist,\" what is \"him\"?",
+    "opts": [
+      "direct object",
+      "subject",
+      "indirect object",
+      "subject complement"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "The assist was thrown to him."
+  },
+  {
+    "n": 49,
+    "ch": 4,
+    "q": "In \"Timmy Peppermint ordered a sandwich, and it is a delicious sandwich,\" what is \"it\"?",
+    "opts": [
+      "subject complement",
+      "subject",
+      "direct object",
+      "indirect object"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "It comes before the verb is."
+  },
+  {
+    "n": 50,
+    "ch": 4,
+    "q": "In \"Cameron went to visit Santa and Mrs. Claus. He asked her when he would see Santa,\" what is \"her\"?",
+    "opts": [
+      "subject complement",
+      "direct object",
+      "subject",
+      "indirect object"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Per his classwork: direct object."
+  },
+  {
+    "n": 51,
+    "ch": 4,
+    "q": "In \"The nicest teacher in the middle school is she,\" what is \"she\"?",
+    "opts": [
+      "subject complement",
+      "indirect object",
+      "subject",
+      "direct object"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "She follows the linking verb is and renames the teacher."
+  },
+  {
+    "n": 52,
+    "ch": 4,
+    "q": "In \"Everybody agreed that the Dons would win the Turkey Bowl,\" what is \"Everybody\"?",
+    "opts": [
+      "subject",
+      "direct object",
+      "indirect object",
+      "subject complement"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Everybody does the agreeing."
+  },
+  {
+    "n": 53,
+    "ch": 5,
+    "q": "Which group lists reflexive/intensive pronouns?",
+    "opts": [
+      "myself, himself, ourselves, themselves",
+      "someone, anyone, nobody",
+      "this, that, these, those",
+      "who, which, what, where"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "Reflexive and intensive pronouns end in -self or -selves."
+  },
+  {
+    "n": 54,
+    "ch": 5,
+    "q": "Which group lists demonstrative pronouns?",
+    "opts": [
+      "who, which, what, where",
+      "someone, anyone, nobody",
+      "myself, himself, herself",
+      "this, that, these, those"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Demonstrative pronouns point to things."
+  },
+  {
+    "n": 55,
+    "ch": 5,
+    "q": "Which group lists interrogative pronouns?",
+    "opts": [
+      "myself, himself, herself",
+      "someone, everyone, nobody",
+      "who, which, what, where",
+      "this, that, these, those"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Interrogative pronouns ask questions."
+  },
+  {
+    "n": 56,
+    "ch": 5,
+    "q": "Which group lists indefinite pronouns?",
+    "opts": [
+      "this, that, these, those",
+      "myself, himself, herself",
+      "who, which, what, where",
+      "someone, anyone, everybody, nobody"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Indefinite pronouns don't name a specific person or thing."
+  },
+  {
+    "n": 57,
+    "ch": 5,
+    "q": "In \"Robert injured himself in 7th grade,\" what is \"himself\"?",
+    "opts": [
+      "subject",
+      "subject complement",
+      "indirect object",
+      "direct object"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Himself receives the action of injured."
+  },
+  {
+    "n": 58,
+    "ch": 5,
+    "q": "In \"Something made a noise in the forest,\" what is \"something\"?",
+    "opts": [
+      "indirect object",
+      "subject",
+      "subject complement",
+      "direct object"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "Something does the action."
+  },
+  {
+    "n": 59,
+    "ch": 5,
+    "q": "In \"Nobody noticed a rabid wombat,\" what is \"Nobody\"?",
+    "opts": [
+      "subject complement",
+      "direct object",
+      "subject",
+      "indirect object"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Nobody does the noticing."
+  },
+  {
+    "n": 60,
+    "ch": 5,
+    "q": "In \"The wombat attacked everyone and bit Robert,\" what is \"everyone\"?",
+    "opts": [
+      "subject complement",
+      "subject",
+      "indirect object",
+      "direct object"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Everyone receives the action of attacked."
+  },
+  {
+    "n": 61,
+    "ch": 5,
+    "q": "In \"Mr. Bobertson bought himself the pet rock as a birthday present,\" what is \"himself\"?",
+    "opts": [
+      "subject complement",
+      "direct object",
+      "subject",
+      "indirect object"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "The rock was bought for himself."
+  },
+  {
+    "n": 62,
+    "ch": 5,
+    "q": "In \"The suspect in the crime could be anyone,\" what is \"anyone\"?",
+    "opts": [
+      "direct object",
+      "subject",
+      "indirect object",
+      "subject complement"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "Anyone follows the linking verb be."
+  },
+  {
+    "n": 63,
+    "ch": 5,
+    "q": "The pronouns in 3.5 can be used...",
+    "opts": [
+      "anywhere a noun can be used",
+      "only after a verb",
+      "only in questions",
+      "only as a subject"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "They can be subject, direct object, indirect object, or subject complement, just like nouns."
+  }
+],
+  terms: [
+  {
+    "word": "noun",
+    "def": "A part of speech that names a person, place, thing, or idea."
+  },
+  {
+    "word": "proper noun",
+    "def": "A noun that names a specific person, place, or thing. It starts with a capital letter."
+  },
+  {
+    "word": "common noun",
+    "def": "A general noun. It is lowercase."
+  },
+  {
+    "word": "subject",
+    "def": "The noun or pronoun that does the action."
+  },
+  {
+    "word": "direct object",
+    "def": "The noun or pronoun that receives the action of the verb."
+  },
+  {
+    "word": "indirect object",
+    "def": "The noun or pronoun that tells to whom or for whom the action is done."
+  },
+  {
+    "word": "subject complement",
+    "def": "A noun or pronoun after a linking verb that renames the subject."
+  },
+  {
+    "word": "pronoun",
+    "def": "A word that takes the place of a noun."
+  },
+  {
+    "word": "personal pronoun",
+    "def": "I, you, he/she/it, we, they and their object forms."
+  },
+  {
+    "word": "antecedent",
+    "def": "The word a pronoun replaces. It must match in number and gender."
+  },
+  {
+    "word": "subject form",
+    "def": "I, you, he/she/it, we, they. Used for subjects and subject complements."
+  },
+  {
+    "word": "object form",
+    "def": "me, you, him/her/it, us, them. Used for direct and indirect objects."
+  },
+  {
+    "word": "reflexive / intensive pronouns",
+    "def": "myself, yourself, himself, herself, itself, ourselves, themselves"
+  },
+  {
+    "word": "demonstrative pronouns",
+    "def": "this, that, these, those"
+  },
+  {
+    "word": "interrogative pronouns",
+    "def": "who, which, what, where"
+  },
+  {
+    "word": "indefinite pronouns",
+    "def": "someone, anyone, everyone, everybody, nobody, nothing, something, several, few, many, all, most, some"
+  }
+]
+});
+
+// English: Unit 3 writing application practice (the test also has a grammar portion).
+STUDY.content.cole.english.push({
+  id: "nouns-pronouns-writing", type: "prompts", unit: "Unit 3", title: "Nouns and pronouns writing practice",
+  intro: "Write your answers on paper, then tick each one when you are happy with it. The test has a grammar part and a writing application part.",
+  groups: [
+  {
+    "title": "Nouns in your own sentences",
+    "qs": [
+      {
+        "n": 1,
+        "q": "Write a sentence that has a proper noun as the subject. Circle the proper noun."
+      },
+      {
+        "n": 2,
+        "q": "Write a sentence with a direct object. Underline the direct object and say what action it receives."
+      },
+      {
+        "n": 3,
+        "q": "Write a sentence with both an indirect object and a direct object (for example, someone gave someone something). Label each."
+      },
+      {
+        "n": 4,
+        "q": "Write a sentence with a subject complement after a linking verb (is, are, was). Label the subject and the subject complement."
+      },
+      {
+        "n": 5,
+        "q": "Write a sentence with at least four nouns: one person, one place, one thing, and one idea."
+      }
+    ]
+  },
+  {
+    "title": "Pronouns in your own sentences",
+    "qs": [
+      {
+        "n": 6,
+        "q": "Write two sentences where the second one uses a pronoun for the noun in the first. Draw an arrow from the pronoun to its antecedent."
+      },
+      {
+        "n": 7,
+        "q": "Write a sentence that uses an object-form pronoun (me, him, her, us, them) as a direct object."
+      },
+      {
+        "n": 8,
+        "q": "Write a sentence that uses an object-form pronoun as an indirect object."
+      },
+      {
+        "n": 9,
+        "q": "Write a sentence that uses a subject-form pronoun as a subject complement (for example, It was ___ who...)."
+      },
+      {
+        "n": 10,
+        "q": "Write a sentence that uses an indefinite pronoun (someone, nobody, everyone, something) as the subject."
+      }
+    ]
+  },
+  {
+    "title": "Short writing (about a paragraph)",
+    "qs": [
+      {
+        "n": 11,
+        "q": "Write 4-5 sentences about your favorite sport or club at school. Use at least three proper nouns and three different pronouns, and make every pronoun match its antecedent."
+      },
+      {
+        "n": 12,
+        "q": "Rewrite this so it doesn't repeat nouns: \"Timmy loves Loyola. Timmy told Timmy's friends that Timmy will join the lacrosse team. The friends said the friends would cheer for Timmy.\""
+      },
+      {
+        "n": 13,
+        "q": "Check yourself: go back to your paragraph and label two nouns as S, DO, IO, or SC, and say which pronoun form (subject or object) each pronoun needs."
+      }
+    ]
+  }
+]
+});
