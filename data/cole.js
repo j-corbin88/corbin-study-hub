@@ -395,8 +395,8 @@ STUDY.content.cole.english.unshift({
 STUDY.content.cole.latin = STUDY.content.cole.latin || [];
 STUDY.content.cole.latin.push({
   id: "latin-ch3-practice", unit: "Chapter 3", title: "Chapter 3 practice test", type: "test", generated: true,
-  intro: "Practice questions built from the Latin Ch. 3 sample quiz: emotion words, question words, numbers, analogies, the Greek alphabet and Greek numbers.",
-  topics: { 1: "Emotion words", 2: "Question words", 3: "Numbers 1-20", 4: "Chapter words and analogies", 5: "Greek letters", 6: "Greek numbers 1-10", 7: "Place words", 8: "Stories 1-4 words" },
+  intro: "Practice questions built from the Latin Ch. 3 sample quiz: emotion words, question words, numbers, analogies and the Greek alphabet.",
+  topics: { 1: "Emotion words", 2: "Question words", 3: "Numbers 1-20", 4: "Chapter words and analogies", 5: "Greek letters", 7: "Place words", 8: "Stories 1-4 words" },
   questions: [
   {
     "n": 1,
@@ -1419,7 +1419,7 @@ STUDY.content.cole.latin.push({
     "q": "What does \"me taedet\" mean?",
     "opts": [
       "I am sad",
-      "I am relaxed (have free time)",
+      "I am not busy",
       "I am bored",
       "I am in love"
     ],
@@ -1434,12 +1434,12 @@ STUDY.content.cole.latin.push({
     "opts": [
       "I am doing badly",
       "I am angry",
-      "I am relaxed (have free time)",
+      "I am not busy",
       "I am in love"
     ],
     "ans": 2,
     "cole": null,
-    "why": "otiosus/a sum = I am relaxed (have free time)."
+    "why": "otiosus/a sum = I am not busy."
   },
   {
     "n": 76,
@@ -1723,216 +1723,6 @@ STUDY.content.cole.latin.push({
   },
   {
     "n": 96,
-    "ch": 6,
-    "q": "What is the Greek (graece) word for 1 (unum)?",
-    "opts": [
-      "δύο",
-      "ἑπτά",
-      "τρία",
-      "ἕν"
-    ],
-    "ans": 3,
-    "cole": null,
-    "why": "1 = unum / unus in Latin = ἕν (hen) in Greek."
-  },
-  {
-    "n": 97,
-    "ch": 6,
-    "q": "What is the Greek (graece) word for 2 (duo)?",
-    "opts": [
-      "δύο",
-      "ὀκτώ",
-      "πέντε",
-      "ἑπτά"
-    ],
-    "ans": 0,
-    "cole": null,
-    "why": "2 = duo in Latin = δύο (dyo) in Greek."
-  },
-  {
-    "n": 98,
-    "ch": 6,
-    "q": "What is the Greek (graece) word for 3 (tria)?",
-    "opts": [
-      "τρία",
-      "ἐννέα",
-      "ὀκτώ",
-      "δέκα"
-    ],
-    "ans": 0,
-    "cole": null,
-    "why": "3 = tria / tres in Latin = τρία (tria) in Greek."
-  },
-  {
-    "n": 99,
-    "ch": 6,
-    "q": "What is the Greek (graece) word for 4 (quattuor)?",
-    "opts": [
-      "ἕν",
-      "ἐννέα",
-      "ἕξ",
-      "τέτταρα"
-    ],
-    "ans": 3,
-    "cole": null,
-    "why": "4 = quattuor in Latin = τέτταρα (tettara) in Greek."
-  },
-  {
-    "n": 100,
-    "ch": 6,
-    "q": "What is the Greek (graece) word for 5 (quinque)?",
-    "opts": [
-      "ἑπτά",
-      "ἕν",
-      "πέντε",
-      "ὀκτώ"
-    ],
-    "ans": 2,
-    "cole": null,
-    "why": "5 = quinque in Latin = πέντε (pente) in Greek."
-  },
-  {
-    "n": 101,
-    "ch": 6,
-    "q": "What is the Greek (graece) word for 6 (sex)?",
-    "opts": [
-      "ἑπτά",
-      "τρία",
-      "ἕξ",
-      "τέτταρα"
-    ],
-    "ans": 2,
-    "cole": null,
-    "why": "6 = sex in Latin = ἕξ (hex) in Greek."
-  },
-  {
-    "n": 102,
-    "ch": 6,
-    "q": "What is the Greek (graece) word for 7 (septem)?",
-    "opts": [
-      "ἑπτά",
-      "πέντε",
-      "ἐννέα",
-      "τρία"
-    ],
-    "ans": 0,
-    "cole": null,
-    "why": "7 = septem in Latin = ἑπτά (hepta) in Greek."
-  },
-  {
-    "n": 103,
-    "ch": 6,
-    "q": "What is the Greek (graece) word for 8 (octo)?",
-    "opts": [
-      "ἐννέα",
-      "ὀκτώ",
-      "πέντε",
-      "δέκα"
-    ],
-    "ans": 1,
-    "cole": null,
-    "why": "8 = octo in Latin = ὀκτώ (okto) in Greek."
-  },
-  {
-    "n": 104,
-    "ch": 6,
-    "q": "What is the Greek (graece) word for 9 (novem)?",
-    "opts": [
-      "ἑπτά",
-      "δέκα",
-      "ἐννέα",
-      "ἕξ"
-    ],
-    "ans": 2,
-    "cole": null,
-    "why": "9 = novem in Latin = ἐννέα (ennea) in Greek."
-  },
-  {
-    "n": 105,
-    "ch": 6,
-    "q": "What is the Greek (graece) word for 10 (decem)?",
-    "opts": [
-      "τρία",
-      "δέκα",
-      "πέντε",
-      "ἕξ"
-    ],
-    "ans": 1,
-    "cole": null,
-    "why": "10 = decem in Latin = δέκα (deka) in Greek."
-  },
-  {
-    "n": 106,
-    "ch": 6,
-    "q": "The Greek number ἕν means:",
-    "opts": [
-      "1",
-      "7",
-      "5",
-      "8"
-    ],
-    "ans": 0,
-    "cole": null,
-    "why": "ἕν (hen) = 1."
-  },
-  {
-    "n": 107,
-    "ch": 6,
-    "q": "The Greek number τρία means:",
-    "opts": [
-      "1",
-      "10",
-      "8",
-      "3"
-    ],
-    "ans": 3,
-    "cole": null,
-    "why": "τρία (tria) = 3."
-  },
-  {
-    "n": 108,
-    "ch": 6,
-    "q": "The Greek number πέντε means:",
-    "opts": [
-      "2",
-      "8",
-      "6",
-      "5"
-    ],
-    "ans": 3,
-    "cole": null,
-    "why": "πέντε (pente) = 5."
-  },
-  {
-    "n": 109,
-    "ch": 6,
-    "q": "The Greek number ἑπτά means:",
-    "opts": [
-      "4",
-      "10",
-      "2",
-      "7"
-    ],
-    "ans": 3,
-    "cole": null,
-    "why": "ἑπτά (hepta) = 7."
-  },
-  {
-    "n": 110,
-    "ch": 6,
-    "q": "The Greek number ἐννέα means:",
-    "opts": [
-      "6",
-      "9",
-      "1",
-      "7"
-    ],
-    "ans": 1,
-    "cole": null,
-    "why": "ἐννέα (ennea) = 9."
-  },
-  {
-    "n": 111,
     "ch": 2,
     "q": "What does \"qualis\" ask?",
     "opts": [
@@ -1946,7 +1736,7 @@ STUDY.content.cole.latin.push({
     "why": "qualis = what sort of?"
   },
   {
-    "n": 112,
+    "n": 97,
     "ch": 2,
     "q": "What does \"-ne\" at the end of a word mean in a question?",
     "opts": [
@@ -1960,7 +1750,7 @@ STUDY.content.cole.latin.push({
     "why": "ne = is it? (yes/no question marker)."
   },
   {
-    "n": 113,
+    "n": 98,
     "ch": 2,
     "q": "What does \"Quomodo se habet?\" mean?",
     "opts": [
@@ -1974,7 +1764,7 @@ STUDY.content.cole.latin.push({
     "why": "se habet = he/she is (doing); te habes = you are."
   },
   {
-    "n": 114,
+    "n": 99,
     "ch": 2,
     "q": "Which question word means \"what sort of\"?",
     "opts": [
@@ -1988,7 +1778,7 @@ STUDY.content.cole.latin.push({
     "why": "qualis = what sort of; quot = how many; quid = what; ubi = where."
   },
   {
-    "n": 115,
+    "n": 100,
     "ch": 7,
     "q": "What does \"in urbe\" mean?",
     "opts": [
@@ -2002,7 +1792,7 @@ STUDY.content.cole.latin.push({
     "why": "in urbe = in the city."
   },
   {
-    "n": 116,
+    "n": 101,
     "ch": 7,
     "q": "What does \"in silva\" mean?",
     "opts": [
@@ -2016,7 +1806,7 @@ STUDY.content.cole.latin.push({
     "why": "in silva = in the forest."
   },
   {
-    "n": 117,
+    "n": 102,
     "ch": 7,
     "q": "What does \"in caelo\" mean?",
     "opts": [
@@ -2030,7 +1820,7 @@ STUDY.content.cole.latin.push({
     "why": "in caelo = in the sky."
   },
   {
-    "n": 118,
+    "n": 103,
     "ch": 7,
     "q": "What does \"in spelunca\" mean?",
     "opts": [
@@ -2044,7 +1834,7 @@ STUDY.content.cole.latin.push({
     "why": "in spelunca = in the cave."
   },
   {
-    "n": 119,
+    "n": 104,
     "ch": 7,
     "q": "What does \"in oceano\" mean?",
     "opts": [
@@ -2058,7 +1848,7 @@ STUDY.content.cole.latin.push({
     "why": "in oceano = in the ocean."
   },
   {
-    "n": 120,
+    "n": 105,
     "ch": 7,
     "q": "What does \"in montibus\" mean?",
     "opts": [
@@ -2072,7 +1862,7 @@ STUDY.content.cole.latin.push({
     "why": "in montibus = in the mountains."
   },
   {
-    "n": 121,
+    "n": 106,
     "ch": 7,
     "q": "What does \"in insula\" mean?",
     "opts": [
@@ -2086,7 +1876,7 @@ STUDY.content.cole.latin.push({
     "why": "in insula = on the island."
   },
   {
-    "n": 122,
+    "n": 107,
     "ch": 7,
     "q": "Which Latin place phrase means \"in the city\"?",
     "opts": [
@@ -2100,7 +1890,7 @@ STUDY.content.cole.latin.push({
     "why": "in the city = in urbe."
   },
   {
-    "n": 123,
+    "n": 108,
     "ch": 7,
     "q": "Which Latin place phrase means \"in the sky\"?",
     "opts": [
@@ -2114,7 +1904,7 @@ STUDY.content.cole.latin.push({
     "why": "in the sky = in caelo."
   },
   {
-    "n": 124,
+    "n": 109,
     "ch": 7,
     "q": "Which Latin place phrase means \"in the cave\"?",
     "opts": [
@@ -2128,7 +1918,7 @@ STUDY.content.cole.latin.push({
     "why": "in the cave = in spelunca."
   },
   {
-    "n": 125,
+    "n": 110,
     "ch": 7,
     "q": "Which Latin place phrase means \"on the island\"?",
     "opts": [
@@ -2142,7 +1932,7 @@ STUDY.content.cole.latin.push({
     "why": "on the island = in insula."
   },
   {
-    "n": 126,
+    "n": 111,
     "ch": 7,
     "q": "What does \"Ubi versatur?\" ask?",
     "opts": [
@@ -2156,7 +1946,7 @@ STUDY.content.cole.latin.push({
     "why": "ubi = where; versatur = he/she is located."
   },
   {
-    "n": 127,
+    "n": 112,
     "ch": 8,
     "q": "What does \"victor\" mean?",
     "opts": [
@@ -2170,7 +1960,7 @@ STUDY.content.cole.latin.push({
     "why": "victor = winner."
   },
   {
-    "n": 128,
+    "n": 113,
     "ch": 8,
     "q": "What does \"vetus\" mean?",
     "opts": [
@@ -2184,7 +1974,7 @@ STUDY.content.cole.latin.push({
     "why": "vetus = old."
   },
   {
-    "n": 129,
+    "n": 114,
     "ch": 8,
     "q": "What does \"fessus\" mean?",
     "opts": [
@@ -2198,7 +1988,7 @@ STUDY.content.cole.latin.push({
     "why": "fessus = tired."
   },
   {
-    "n": 130,
+    "n": 115,
     "ch": 8,
     "q": "What does \"vincit\" mean?",
     "opts": [
@@ -2212,7 +2002,7 @@ STUDY.content.cole.latin.push({
     "why": "vincit = wins."
   },
   {
-    "n": 131,
+    "n": 116,
     "ch": 8,
     "q": "What does \"insilit\" mean?",
     "opts": [
@@ -2226,7 +2016,7 @@ STUDY.content.cole.latin.push({
     "why": "insilit = jumps in."
   },
   {
-    "n": 132,
+    "n": 117,
     "ch": 8,
     "q": "What does \"aquam\" mean?",
     "opts": [
@@ -2240,7 +2030,7 @@ STUDY.content.cole.latin.push({
     "why": "aquam = water (as an object)."
   },
   {
-    "n": 133,
+    "n": 118,
     "ch": 8,
     "q": "What does \"frigida\" mean?",
     "opts": [
@@ -2254,7 +2044,7 @@ STUDY.content.cole.latin.push({
     "why": "frigida = cold."
   },
   {
-    "n": 134,
+    "n": 119,
     "ch": 8,
     "q": "What does \"apodyterium\" mean?",
     "opts": [
@@ -2268,7 +2058,7 @@ STUDY.content.cole.latin.push({
     "why": "apodyterium = changing room."
   },
   {
-    "n": 135,
+    "n": 120,
     "ch": 8,
     "q": "What does \"frigidarium\" mean?",
     "opts": [
@@ -2282,7 +2072,7 @@ STUDY.content.cole.latin.push({
     "why": "frigidarium = cold bath room."
   },
   {
-    "n": 136,
+    "n": 121,
     "ch": 8,
     "q": "What does \"filius\" mean?",
     "opts": [
@@ -2296,7 +2086,7 @@ STUDY.content.cole.latin.push({
     "why": "filius = son."
   },
   {
-    "n": 137,
+    "n": 122,
     "ch": 8,
     "q": "What does \"magnus\" mean?",
     "opts": [
@@ -2310,7 +2100,7 @@ STUDY.content.cole.latin.push({
     "why": "magnus = big."
   },
   {
-    "n": 138,
+    "n": 123,
     "ch": 8,
     "q": "What does \"parvus\" mean?",
     "opts": [
@@ -2324,7 +2114,7 @@ STUDY.content.cole.latin.push({
     "why": "parvus = small."
   },
   {
-    "n": 139,
+    "n": 124,
     "ch": 8,
     "q": "What does \"euge\" mean?",
     "opts": [
@@ -2338,7 +2128,7 @@ STUDY.content.cole.latin.push({
     "why": "euge = hooray!."
   },
   {
-    "n": 140,
+    "n": 125,
     "ch": 8,
     "q": "What does \"eheu\" mean?",
     "opts": [
@@ -2352,7 +2142,7 @@ STUDY.content.cole.latin.push({
     "why": "eheu = oh no! / alas!."
   },
   {
-    "n": 141,
+    "n": 126,
     "ch": 8,
     "q": "What does \"currit\" mean?",
     "opts": [
@@ -2366,7 +2156,7 @@ STUDY.content.cole.latin.push({
     "why": "currit = runs."
   },
   {
-    "n": 142,
+    "n": 127,
     "ch": 8,
     "q": "What does \"ambulat\" mean?",
     "opts": [
@@ -2380,7 +2170,7 @@ STUDY.content.cole.latin.push({
     "why": "ambulat = walks."
   },
   {
-    "n": 143,
+    "n": 128,
     "ch": 8,
     "q": "What does \"ridet\" mean?",
     "opts": [
@@ -2394,7 +2184,7 @@ STUDY.content.cole.latin.push({
     "why": "ridet = laughs."
   },
   {
-    "n": 144,
+    "n": 129,
     "ch": 8,
     "q": "What does \"rapidus\" mean?",
     "opts": [
@@ -2408,7 +2198,7 @@ STUDY.content.cole.latin.push({
     "why": "rapidus = fast."
   },
   {
-    "n": 145,
+    "n": 130,
     "ch": 8,
     "q": "What does \"lentus\" mean?",
     "opts": [
@@ -2422,7 +2212,7 @@ STUDY.content.cole.latin.push({
     "why": "lentus = slow."
   },
   {
-    "n": 146,
+    "n": 131,
     "ch": 8,
     "q": "What does \"pater\" mean?",
     "opts": [
@@ -2436,7 +2226,7 @@ STUDY.content.cole.latin.push({
     "why": "pater = father."
   },
   {
-    "n": 147,
+    "n": 132,
     "ch": 8,
     "q": "What does \"palaestra\" mean?",
     "opts": [
@@ -2450,7 +2240,7 @@ STUDY.content.cole.latin.push({
     "why": "palaestra = wrestling ground (gym)."
   },
   {
-    "n": 148,
+    "n": 133,
     "ch": 8,
     "q": "What does \"aqua\" mean?",
     "opts": [
@@ -2462,6 +2252,202 @@ STUDY.content.cole.latin.push({
     "ans": 2,
     "cole": null,
     "why": "aqua = water."
+  },
+  {
+    "n": 134,
+    "ch": 3,
+    "q": "What number is \"tres\"? (write it out in English)",
+    "opts": [
+      "three",
+      "eleven",
+      "fifteen",
+      "four"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "tres = three (3)."
+  },
+  {
+    "n": 135,
+    "ch": 3,
+    "q": "What number is \"septem\"? (write it out in English)",
+    "opts": [
+      "nineteen",
+      "ten",
+      "seven",
+      "four"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "septem = seven (7)."
+  },
+  {
+    "n": 136,
+    "ch": 3,
+    "q": "What number is \"duodecim\"? (write it out in English)",
+    "opts": [
+      "eighteen",
+      "twelve",
+      "three",
+      "five"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "duodecim = twelve (12)."
+  },
+  {
+    "n": 137,
+    "ch": 3,
+    "q": "What number is \"tredecim\"? (write it out in English)",
+    "opts": [
+      "fifteen",
+      "eighteen",
+      "sixteen",
+      "thirteen"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "tredecim = thirteen (13)."
+  },
+  {
+    "n": 138,
+    "ch": 3,
+    "q": "What number is \"quattuordecim\"? (write it out in English)",
+    "opts": [
+      "thirteen",
+      "five",
+      "twelve",
+      "fourteen"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "quattuordecim = fourteen (14)."
+  },
+  {
+    "n": 139,
+    "ch": 3,
+    "q": "What number is \"sedecim\"? (write it out in English)",
+    "opts": [
+      "seven",
+      "sixteen",
+      "fifteen",
+      "eleven"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "sedecim = sixteen (16)."
+  },
+  {
+    "n": 140,
+    "ch": 3,
+    "q": "What number is \"septendecim\"? (write it out in English)",
+    "opts": [
+      "seventeen",
+      "ten",
+      "seven",
+      "three"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "septendecim = seventeen (17)."
+  },
+  {
+    "n": 141,
+    "ch": 3,
+    "q": "What number is \"duodeviginti\"? (write it out in English)",
+    "opts": [
+      "ten",
+      "three",
+      "thirteen",
+      "eighteen"
+    ],
+    "ans": 3,
+    "cole": null,
+    "why": "duodeviginti = eighteen (18)."
+  },
+  {
+    "n": 142,
+    "ch": 3,
+    "q": "What number is \"undeviginti\"? (write it out in English)",
+    "opts": [
+      "nineteen",
+      "one",
+      "four",
+      "twelve"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "undeviginti = nineteen (19)."
+  },
+  {
+    "n": 143,
+    "ch": 3,
+    "q": "What number is \"viginti\"? (write it out in English)",
+    "opts": [
+      "twenty",
+      "thirteen",
+      "two",
+      "four"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "viginti = twenty (20)."
+  },
+  {
+    "n": 144,
+    "ch": 8,
+    "q": "What does \"cautus\" mean?",
+    "opts": [
+      "fast",
+      "careful",
+      "tired",
+      "ignorant"
+    ],
+    "ans": 1,
+    "cole": null,
+    "why": "cautus = careful."
+  },
+  {
+    "n": 145,
+    "ch": 8,
+    "q": "What does \"superbus\" mean (in his stories vocab)?",
+    "opts": [
+      "tired",
+      "slow",
+      "ignorant",
+      "careful"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Per his class list: superbus = ignorant."
+  },
+  {
+    "n": 146,
+    "ch": 4,
+    "q": "Finish the analogy: ridet : laetus :: exclamat : ___",
+    "opts": [
+      "ambulat",
+      "bibit",
+      "audit",
+      "induit"
+    ],
+    "ans": 2,
+    "cole": null,
+    "why": "Answer given for the sample quiz: audit."
+  },
+  {
+    "n": 147,
+    "ch": 1,
+    "q": "The Cyclops is hungry. Which phrase fits (he/she form)?",
+    "opts": [
+      "esurit",
+      "alget",
+      "sitit",
+      "aestuat"
+    ],
+    "ans": 0,
+    "cole": null,
+    "why": "esurio (I) becomes esurit (he/she)."
   }
 ],
   terms: [
@@ -2726,18 +2712,6 @@ STUDY.content.cole.latin.push({
     "def": "I am bored"
   },
   {
-    "word": "otiosus/a sum",
-    "def": "I am relaxed (have free time)"
-  },
-  {
-    "word": "negotiosus/a sum",
-    "def": "I am busy"
-  },
-  {
-    "word": "iocosus/a sum",
-    "def": "I am funny (joking)"
-  },
-  {
     "word": "aequo animo sum",
     "def": "I am calm"
   },
@@ -2756,46 +2730,6 @@ STUDY.content.cole.latin.push({
   {
     "word": "undeviginti",
     "def": "19 (XIX)"
-  },
-  {
-    "word": "ἕν",
-    "def": "1 in Greek (hen); Latin unum / unus"
-  },
-  {
-    "word": "δύο",
-    "def": "2 in Greek (dyo); Latin duo"
-  },
-  {
-    "word": "τρία",
-    "def": "3 in Greek (tria); Latin tria / tres"
-  },
-  {
-    "word": "τέτταρα",
-    "def": "4 in Greek (tettara); Latin quattuor"
-  },
-  {
-    "word": "πέντε",
-    "def": "5 in Greek (pente); Latin quinque"
-  },
-  {
-    "word": "ἕξ",
-    "def": "6 in Greek (hex); Latin sex"
-  },
-  {
-    "word": "ἑπτά",
-    "def": "7 in Greek (hepta); Latin septem"
-  },
-  {
-    "word": "ὀκτώ",
-    "def": "8 in Greek (okto); Latin octo"
-  },
-  {
-    "word": "ἐννέα",
-    "def": "9 in Greek (ennea); Latin novem"
-  },
-  {
-    "word": "δέκα",
-    "def": "10 in Greek (deka); Latin decem"
   },
   {
     "word": "in urbe",
@@ -2928,6 +2862,177 @@ STUDY.content.cole.latin.push({
   {
     "word": "Dana, Marcus, Silvia, Balbus, Cara",
     "def": "the people (characters) in stories 1-4"
+  },
+  {
+    "word": "cautus",
+    "def": "careful"
+  },
+  {
+    "word": "superbus",
+    "def": "ignorant"
+  },
+  {
+    "word": "otiosus/a/um sum",
+    "def": "I am not busy"
+  },
+  {
+    "word": "iocosus/a/um sum",
+    "def": "I am funny (joking)"
+  },
+  {
+    "word": "negotiosus/a/um sum",
+    "def": "I am busy"
+  },
+  {
+    "word": "tres",
+    "def": "three (3)"
+  }
+]
+});
+
+// Latin: spell the numbers 1-20 (typed practice; the real quiz has him write out Latin numbers).
+STUDY.content.cole.latin.push({
+  id: "latin-numbers-spelling", type: "spelling", unit: "Chapter 3", title: "Latin numbers 1-20 spelling",
+  words: [
+  {
+    "word": "unus",
+    "pos": "number",
+    "pic": "1",
+    "def": "One (1) in Latin.",
+    "sentence": "1 in Latin is unus."
+  },
+  {
+    "word": "duo",
+    "pos": "number",
+    "pic": "2",
+    "def": "Two (2) in Latin.",
+    "sentence": "2 in Latin is duo."
+  },
+  {
+    "word": "tres",
+    "pos": "number",
+    "pic": "3",
+    "def": "Three (3) in Latin.",
+    "sentence": "3 in Latin is tres."
+  },
+  {
+    "word": "quattuor",
+    "pos": "number",
+    "pic": "4",
+    "def": "Four (4) in Latin.",
+    "sentence": "4 in Latin is quattuor."
+  },
+  {
+    "word": "quinque",
+    "pos": "number",
+    "pic": "5",
+    "def": "Five (5) in Latin.",
+    "sentence": "5 in Latin is quinque."
+  },
+  {
+    "word": "sex",
+    "pos": "number",
+    "pic": "6",
+    "def": "Six (6) in Latin.",
+    "sentence": "6 in Latin is sex."
+  },
+  {
+    "word": "septem",
+    "pos": "number",
+    "pic": "7",
+    "def": "Seven (7) in Latin.",
+    "sentence": "7 in Latin is septem."
+  },
+  {
+    "word": "octo",
+    "pos": "number",
+    "pic": "8",
+    "def": "Eight (8) in Latin.",
+    "sentence": "8 in Latin is octo."
+  },
+  {
+    "word": "novem",
+    "pos": "number",
+    "pic": "9",
+    "def": "Nine (9) in Latin.",
+    "sentence": "9 in Latin is novem."
+  },
+  {
+    "word": "decem",
+    "pos": "number",
+    "pic": "10",
+    "def": "Ten (10) in Latin.",
+    "sentence": "10 in Latin is decem."
+  },
+  {
+    "word": "undecim",
+    "pos": "number",
+    "pic": "11",
+    "def": "Eleven (11) in Latin.",
+    "sentence": "11 in Latin is undecim."
+  },
+  {
+    "word": "duodecim",
+    "pos": "number",
+    "pic": "12",
+    "def": "Twelve (12) in Latin.",
+    "sentence": "12 in Latin is duodecim."
+  },
+  {
+    "word": "tredecim",
+    "pos": "number",
+    "pic": "13",
+    "def": "Thirteen (13) in Latin.",
+    "sentence": "13 in Latin is tredecim."
+  },
+  {
+    "word": "quattuordecim",
+    "pos": "number",
+    "pic": "14",
+    "def": "Fourteen (14) in Latin.",
+    "sentence": "14 in Latin is quattuordecim."
+  },
+  {
+    "word": "quindecim",
+    "pos": "number",
+    "pic": "15",
+    "def": "Fifteen (15) in Latin.",
+    "sentence": "15 in Latin is quindecim."
+  },
+  {
+    "word": "sedecim",
+    "pos": "number",
+    "pic": "16",
+    "def": "Sixteen (16) in Latin.",
+    "sentence": "16 in Latin is sedecim."
+  },
+  {
+    "word": "septendecim",
+    "pos": "number",
+    "pic": "17",
+    "def": "Seventeen (17) in Latin.",
+    "sentence": "17 in Latin is septendecim."
+  },
+  {
+    "word": "duodeviginti",
+    "pos": "number",
+    "pic": "18",
+    "def": "Eighteen (18) in Latin.",
+    "sentence": "18 in Latin is duodeviginti."
+  },
+  {
+    "word": "undeviginti",
+    "pos": "number",
+    "pic": "19",
+    "def": "Nineteen (19) in Latin.",
+    "sentence": "19 in Latin is undeviginti."
+  },
+  {
+    "word": "viginti",
+    "pos": "number",
+    "pic": "20",
+    "def": "Twenty (20) in Latin.",
+    "sentence": "20 in Latin is viginti."
   }
 ]
 });
