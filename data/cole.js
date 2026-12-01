@@ -2419,7 +2419,7 @@ STUDY.content.cole.latin.push({
     ],
     "ans": 2,
     "cole": null,
-    "why": "Per his class list: superbus = ignorant."
+    "why": "His teacher says: superbus = ignorant."
   },
   {
     "n": 146,
@@ -2433,7 +2433,7 @@ STUDY.content.cole.latin.push({
     ],
     "ans": 2,
     "cole": null,
-    "why": "Answer given for the sample quiz: audit."
+    "why": "The answer to use is audit."
   },
   {
     "n": 147,
