@@ -2256,7 +2256,7 @@ STUDY.content.cole.latin.push({
   {
     "n": 134,
     "ch": 3,
-    "q": "What number is \"tres\"? (write it out in English)",
+    "q": "What number is \"tria\"? (write it out in English)",
     "opts": [
       "three",
       "eleven",
@@ -2265,7 +2265,7 @@ STUDY.content.cole.latin.push({
     ],
     "ans": 0,
     "cole": null,
-    "why": "tres = three (3)."
+    "why": "tria = three (3)."
   },
   {
     "n": 135,
@@ -2508,7 +2508,7 @@ STUDY.content.cole.latin.push({
     "def": "how many"
   },
   {
-    "word": "unus",
+    "word": "unum",
     "def": "1"
   },
   {
@@ -2516,7 +2516,7 @@ STUDY.content.cole.latin.push({
     "def": "2"
   },
   {
-    "word": "tres / tria",
+    "word": "tria",
     "def": "3"
   },
   {
@@ -2884,7 +2884,7 @@ STUDY.content.cole.latin.push({
     "def": "I am busy"
   },
   {
-    "word": "tres",
+    "word": "tria",
     "def": "three (3)"
   }
 ]
@@ -2895,11 +2895,11 @@ STUDY.content.cole.latin.push({
   id: "latin-numbers-spelling", type: "spelling", unit: "Chapter 3", title: "Latin numbers 1-20 spelling",
   words: [
   {
-    "word": "unus",
+    "word": "unum",
     "pos": "number",
     "pic": "1",
     "def": "One (1) in Latin.",
-    "sentence": "1 in Latin is unus."
+    "sentence": "1 in Latin is unum."
   },
   {
     "word": "duo",
@@ -2909,11 +2909,11 @@ STUDY.content.cole.latin.push({
     "sentence": "2 in Latin is duo."
   },
   {
-    "word": "tres",
+    "word": "tria",
     "pos": "number",
     "pic": "3",
     "def": "Three (3) in Latin.",
-    "sentence": "3 in Latin is tres."
+    "sentence": "3 in Latin is tria."
   },
   {
     "word": "quattuor",
