@@ -5,7 +5,7 @@
 window.STUDY = window.STUDY || { content: {} };
 STUDY.plan = {
   cole: {
-    updated: "2026-12-03",
+    updated: "2026-12-04",
     // evening capacity in minutes by weekday number (0 = Sun). free: true marks evenings used for head starts.
     evenings: {
       1: { label: "Soccer night", cap: 40 },
@@ -44,7 +44,8 @@ STUDY.plan = {
       { date: "2026-12-21", text: "Christmas break" },
       { date: "2026-12-22", text: "Christmas break" },
       { date: "2026-12-23", text: "Christmas break" },
-      { date: "2026-12-24", text: "Christmas break" }
+      { date: "2026-12-24", text: "Christmas break" },
+      { date: "2026-12-25", text: "Christmas break" }
     ]
   }
 };
