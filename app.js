@@ -164,14 +164,13 @@
     });
     const prio = { test: 0, quiz: 1, verse: 2 };
     Object.values(groups).sort((a, b) => prio[a.kind] - prio[b.kind] || (a.date < b.date ? -1 : 1)).forEach(t => {
-      const mins = t.kind === "test" ? [25, 20] : t.kind === "verse" ? [10, 10, 10] : [15, 15];
-      const free = t.kind === "verse";
+      // study starts 7 days before a test, 3 days before a quiz or verse, and runs every day up to the due date
+      const lead = t.kind === "test" ? 7 : 3;
       const days = [];
-      for (let d = addD(parseD(t.date), -1), n = 0; n < 21 && days.length < mins.length && isoD(d) >= fromISO; d = addD(d, -1), n++) {
-        if (room(d, mins[0], free)) days.push(d);
-      }
+      for (let n = lead; n >= 1; n--) { const d = addD(parseD(t.date), -n); if (isoD(d) >= fromISO) days.push(d); }
+      const mins = days.map(() => 15);
       days.reverse().forEach((d, i) => add(d, {
-        label: t.studyLabel || t.title, min: mins[i], setId: t.setId, subject: t.subject,
+        key: t.studyKey || (t.date + "|" + t.title), label: t.studyLabel || t.title, kind: t.kind, min: mins[i], setId: t.setId, subject: t.subject,
         sub: t.setId ? t.practice : (t.studyNeeds || t.needs)
       }));
     });
@@ -193,25 +192,55 @@
     const now = new Date(), dow = now.getDay();
     const today = isoD(now);
     const base = dow === 0 ? addD(now, 1) : dow === 6 ? addD(now, 2) : addD(now, 1 - dow);
-    const start = addD(base, which * 7), fri = addD(start, 4);
+    const start = addD(base, which * 7), fri = addD(start, 6);
     const { sessions, load } = planSessions(plan, dow === 0 || dow === 6 ? isoD(base) : isoD(addD(now, 1 - dow)));
-    const cardH = (cls, title, sub, open) => {
-      const body = `<b>${esc(title)}</b><small>${sub}</small>`;
-      return open ? `<button class="it ${cls}" data-open="${esc(JSON.stringify(open))}">${body}</button>` : `<div class="it ${cls}">${body}</div>`;
+    // short label: drop the parenthetical and trim long titles
+    const trim = (t, n) => { t = String(t).replace(/\s*\(.*$/, "").replace(/^(Math|Latin|Science|English|Civics|Theology) (quiz|test): /i, "").trim(); t = t.charAt(0).toUpperCase() + t.slice(1); return t.length > n ? t.slice(0, n - 1).trimEnd() + "\u2026" : t; };
+    const icon = id => { const x = S.subjects.find(z => z.id === id); return x ? x.icon : ""; };
+    const chip = (cls, ic, text, tip, open) => {
+      const body = `<span class="ic">${ic}</span><span class="tx">${esc(text)}</span>`;
+      return open ? `<button class="it ${cls}" title="${esc(tip)}" data-open="${esc(JSON.stringify(open))}">${body}</button>` : `<div class="it ${cls}" title="${esc(tip)}">${body}</div>`;
     };
     const openOf = (setId, subject) => setId ? { p: profileId, s: subject, set: setId } : null;
-    const days = [0, 1, 2, 3, 4].map(i => {
-      const d = addD(start, i), k = isoD(d), e = plan.evenings[d.getDay()] || {};
-      const due = plan.due.filter(x => x.date === k).map(x =>
-        cardH(x.setId ? "ok" : "need", x.title, esc(x.subj) + " &middot; " + esc(x.setId ? (x.ready || "ready") : (x.needs || "")), openOf(x.setId, x.subject))).join("");
-      const ses = (sessions[k] || []).map(s =>
-        cardH((s.setId ? "ok" : "need") + " dash" + (k < today ? " past" : ""), s.label, `${s.min} min &middot; ${esc(s.sub || "")}`, openOf(s.setId, s.subject))).join("");
-      const tot = load[k] || 0;
-      return `<div class="wday${k === today ? " today" : ""}"><p class="wdh">${DOW[d.getDay()]}<span>${short(d)}${k === today ? " &middot; today" : ""} &middot; ${esc(e.label || "")}</span></p>
-        <div class="wblk"><p class="wsec">Due</p>${due || '<p class="wnone">Nothing due</p>'}</div>
-        <div class="wblk"><p class="wsec">Study</p>${ses || '<p class="wnone">No study</p>'}</div>
-        <p class="wtot">${tot ? tot + " min study" : "No study"}</p></div>`;
-    }).join("");
+    const dayCols = [0, 1, 2, 3, 4, 5, 6].map(i => { const d = addD(start, i); return { d, k: isoD(d), e: plan.evenings[d.getDay()] || {} }; });
+    const gkey = x => x.studyKey || (x.date + "|" + x.title);
+    const weekKeys = new Set(dayCols.map(c => c.k));
+    const graded = plan.due.filter(x => x.kind !== "task");
+    // extra credit (or a task marked for: "<test title>") rides along with its test or quiz
+    const attach = x => x.kind === "task" && (graded.find(g => (x.for && g.title === x.for) || (!x.for && /extra credit/i.test(x.title) && g.date === x.date && g.subject === x.subject)));
+    const hwItems = plan.due.filter(x => x.kind === "task" && !attach(x));
+    // one row per test or quiz: its study sessions and its solid box live together
+    const rowMap = {};
+    graded.forEach(x => { const k = gkey(x); (rowMap[k] = rowMap[k] || { key: k, kind: x.kind, date: x.date, due: [], ses: {} }).due.push(x); if (x.date < rowMap[k].date) rowMap[k].date = x.date; });
+    dayCols.forEach(c => (sessions[c.k] || []).filter(z => !z.filler && z.key && rowMap[z.key]).forEach(z => { (rowMap[z.key].ses[c.k] = rowMap[z.key].ses[c.k] || []).push(z); }));
+    const rows = Object.values(rowMap).filter(r => r.due.some(x => weekKeys.has(x.date)) || Object.keys(r.ses).length).sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
+    const heads = dayCols.map(c => `<div class="wdh${c.k === today ? " today" : ""}">${DOW[c.d.getDay()]} <span>${short(c.d)}</span></div>`).join("");
+    const cell = (c, inner) => `<div class="wcell${c.k === today ? " today" : ""}">${inner}</div>`;
+    const hwRow = dayCols.map(c => cell(c, chip("hwk" + (c.k < today ? " past" : ""), "\ud83d\udcd6", "Read for ELA", "Read for ELA, every night", null) + hwItems.filter(x => x.date === c.k).map(x => {
+      const ok = !x.needs;
+      return chip((ok ? "hwk" : "need") + (c.k < today ? " past" : ""), icon(x.subject), trim(x.title, 40), x.title + (ok ? "" : " (" + x.needs + ")"), null);
+    }).join(""))).join("");
+    const laneBlock = (label, list) => {
+      const n = Math.max(list.length, 1);
+      const body = list.length ? list.map(r => dayCols.map(c => {
+        const past = c.k < today ? " past" : "";
+        const ses = (r.ses[c.k] || []).map(z => chip((z.setId ? "ok" : "need") + " dash" + past, icon(z.subject), trim(z.label, 22), z.label + " study", openOf(z.setId, z.subject))).join("");
+        const due = r.due.filter(x => x.date === c.k).map(x => {
+          const ok = !!x.setId;
+          const main = chip((ok ? "ok" : "need") + past, icon(x.subject), trim(x.title, 40), x.title + (ok ? "" : " (" + (x.needs || "") + ")"), openOf(x.setId, x.subject));
+          const extra = plan.due.filter(t => t.kind === "task" && attach(t) === x).map(t => chip((t.needs ? "need" : "hwk") + past, "\u2795", "Extra credit", t.title + (t.needs ? " (" + t.needs + ")" : ""), null)).join("");
+          return main + extra;
+        }).join("");
+        return cell(c, ses + due);
+      }).join("")).join("") : dayCols.map(c => cell(c, "")).join("");
+      return `<div class="wsep"></div><div class="wlane" style="grid-row:span ${n}">${label}</div>${body}`;
+    };
+    const tests = rows.filter(r => r.kind === "test"), quizzes = rows.filter(r => r.kind !== "test");
+    const fill = dayCols.map(c => (sessions[c.k] || []).filter(z => z.filler).map(z =>
+      chip("ok dash" + (c.k < today ? " past" : ""), icon(z.subject), z.label, z.label, openOf(z.setId, z.subject))).join(""));
+    const fillRow = fill.some(h => h) ? `<div class="wsep"></div><div class="wlane">Review</div>${dayCols.map((c, i) => cell(c, fill[i])).join("")}` : "";
+    const grid = `<div class="wlane"></div>${heads}<div class="wsep"></div><div class="wlane">HW</div>${hwRow}${laneBlock("Tests", tests)}${laneBlock("Quizzes", quizzes)}${fillRow}`;
+
     // what still needs to be sent for this week
     const missing = plan.due.filter(x => !x.setId && x.send && x.date >= isoD(start) && x.date <= isoD(fri) && x.date >= today);
     let bar;
@@ -221,7 +250,7 @@
     } else {
       bar = `<div class="wbar good"><b>Nothing needed from you${which ? " yet" : " this week"}.</b> ${which ? "Nothing graded is on the calendar for this week so far. New quizzes get added as teachers post them." : "Everything due has study material."}</div>`;
     }
-    const coming = (plan.coming || []).filter(c => c.date > isoD(fri)).slice(0, 5)
+    const coming = (plan.coming || []).filter(c => c.date >= (today > isoD(start) ? today : isoD(start))).slice(0, 5)
       .map(c => `${DOW[parseD(c.date).getDay()]} ${short(parseD(c.date))} ${esc(c.text)}`).join(" &middot; ");
     return `<section class="card" id="parent-week">
       <div class="wtop"><h2 style="margin:0">${esc(S.profiles.find(p => p.id === profileId).name)}'s week</h2>
@@ -229,8 +258,8 @@
           <button data-week="0" aria-pressed="${which === 0}">This week</button><button data-week="1" aria-pressed="${which === 1}">Next week</button></div>
         <span class="sub" style="margin:0">${short(start)} - ${short(fri)}${plan.updated ? " &middot; updated " + esc(short(parseD(plan.updated))) : ""}</span></div>
       ${bar}
-      <div class="wscroll"><div class="wwk">${days}</div></div>
-      <div class="wleg"><span><i style="background:#ebfbee"></i>Ready (tap to open)</span><span><i style="background:#fff4e6"></i>Needs material from you</span><span><i class="d"></i>Dashed = study session</span></div>
+      <div class="wscroll"><div class="wwk">${grid}</div></div>
+      <div class="wleg"><span><i style="background:#ebfbee"></i>Ready (tap to open)</span><span><i style="background:#fff4e6"></i>Needs material from you</span><span><i style="background:#e9ecef"></i>Homework</span><span><i class="d"></i>Dashed = study session</span></div>
       ${coming ? `<div class="wsoon"><b>Coming up</b> &nbsp; ${coming}</div>` : ""}
     </section>`;
   }
