@@ -265,6 +265,7 @@
   }
   let weekWhich = 0;
   function viewParent() {
+    sync();
     const N = S.needs || {};
     const blocks = S.profiles.map(p => {
       const subs = p.subjects ? S.subjects.filter(s => p.subjects.includes(s.id)) : S.subjects;
@@ -290,6 +291,7 @@
   function viewHome() {
     if (state.parent) return viewParent();
     state.setId = null;
+    sync();
     const list = sets();
     $("#main").innerHTML = `
       <div class="crumbs">${esc(profile().name)}</div>
@@ -352,6 +354,7 @@
   }
 
   function viewSet() {
+    sync();
     const x = curSet();
     if (!x) return viewHome();
     const tabs = (TABS[x.type] || TABS.vocab).filter(t => !(t[0] === "order" && !x.events));
@@ -971,10 +974,29 @@ ${hasCole ? `<td>${q.cole == null ? "" : `<b>${LETTERS[q.cole]}.</b> ${esc(q.opt
     }
   });
 
+  // keep the current view in the page address so a refresh (or the Back button) stays where you were
+  const hashOf = () => state.parent ? "#/parent" : "#/" + state.profile + "/" + state.subject + (state.setId ? "/" + encodeURIComponent(state.setId) : "");
+  function sync() { const h = hashOf(); if (location.hash !== h) { try { history.pushState(null, "", h); } catch (e) { location.hash = h; } } }
+  function applyHash() {
+    const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
+    if (!parts.length) return false;
+    if (parts[0] === "parent") {
+      state.parent = true; renderProfile(); renderSidebar(); loadAll().then(viewParent); return true;
+    }
+    if (!S.profiles.some(p => p.id === parts[0])) return false;
+    state.parent = false; state.profile = parts[0];
+    if (parts[1] && S.subjects.some(x => x.id === parts[1])) state.subject = parts[1];
+    fixSubject(); state.setId = parts[2] || null; state.mode = null;
+    renderProfile(); renderSidebar();
+    loadContent(state.profile).then(() => state.setId ? viewSet() : viewHome());
+    return true;
+  }
+  window.addEventListener("popstate", () => { if (location.hash !== hashOf()) applyHash(); });
+
   // ---------- boot ----------
   renderProfile();
   renderSidebar();
   const sideOpen = window.innerWidth > 800 && store.get("sh:side") !== "0";
   setSide(sideOpen);
-  loadContent(state.profile).then(viewHome);
+  if (!applyHash()) loadContent(state.profile).then(viewHome);
 })();
