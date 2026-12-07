@@ -239,7 +239,7 @@
     const fill = dayCols.map(c => (sessions[c.k] || []).filter(z => z.filler).map(z =>
       chip("ok dash" + (c.k < today ? " past" : ""), icon(z.subject), z.label, z.label, openOf(z.setId, z.subject))).join(""));
     const fillRow = fill.some(h => h) ? `<div class="wsep"></div><div class="wlane">Review</div>${dayCols.map((c, i) => cell(c, fill[i])).join("")}` : "";
-    const grid = `<div class="wlane"></div>${heads}<div class="wsep"></div><div class="wlane">HW</div>${hwRow}${laneBlock("Tests", tests)}${laneBlock("Quizzes", quizzes)}${fillRow}`;
+    const grid = `<div class="wlane"></div>${heads}<div class="wsep"></div><div class="wlane">HW</div>${hwRow}${laneBlock("Tests", tests)}${laneBlock("Quizzes", quizzes)}`;
 
     // what still needs to be sent for this week
     const missing = plan.due.filter(x => !x.setId && x.send && x.date >= isoD(start) && x.date <= isoD(fri) && x.date >= today);
