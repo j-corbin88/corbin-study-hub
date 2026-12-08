@@ -4068,3 +4068,873 @@ STUDY.content.cole.english.push({
   }
 ]
 });
+
+// English: Growing Your Vocabulary, Chapter 6: Gravity Is Good for Everyone (Unit 6). Roots grav, pend/pens; suffixes -ant, -ive, -ate.
+STUDY.content.cole.english.push({
+  "id": "gravity-words",
+  "type": "vocab",
+  "unit": "Unit 6",
+  "title": "Gravity Is Good for Everyone (Chapter 6)",
+  "words": [
+    {
+      "word": "grave",
+      "pos": "adjective",
+      "def": "Gloomy; causing heaviness of spirit; or serious. (Root grav = heavy.)",
+      "sentence": "The doctor wore a grave expression as she read the test results."
+    },
+    {
+      "word": "gravitate",
+      "pos": "verb",
+      "def": "To move toward something that pulls you, like a sport or hobby you like. (Root grav = heavy + -ate = to cause to be.)",
+      "sentence": "Kids gravitate toward the playground at recess."
+    },
+    {
+      "word": "aggravate",
+      "pos": "verb",
+      "def": "To make worse or more serious; to bother or annoy. (Root grav = heavy.)",
+      "sentence": "Scratching a mosquito bite will only aggravate the itch."
+    },
+    {
+      "word": "pendulum",
+      "pos": "noun",
+      "def": "An object that hangs down and swings in a regular motion. (Root pend = hang.)",
+      "sentence": "The pendulum in the grandfather clock swings back and forth every second."
+    },
+    {
+      "word": "pendant",
+      "pos": "noun",
+      "def": "A piece of jewelry that hangs around the neck. (Root pend = hang + -ant.)",
+      "sentence": "She wore a silver pendant shaped like a star."
+    },
+    {
+      "word": "appendix",
+      "pos": "noun",
+      "def": "Extra material attached to the end of a written work; it \"hangs on\" the book. (Root pend = hang.)",
+      "sentence": "Look in the appendix at the back of the book for the map."
+    },
+    {
+      "word": "pending",
+      "pos": "adjective",
+      "def": "Hanging or waiting; not yet decided or finished. Can also work like \"until\": Pending a weather report... (Root pend = hang.)",
+      "sentence": "The ski trip is pending until we see the weather report."
+    },
+    {
+      "word": "pensive",
+      "pos": "adjective",
+      "def": "Deep in thought or worried. (Root pens = hang + -ive = performing an action.)",
+      "sentence": "Mia was pensive as she stared out the window and thought about the move."
+    }
+  ]
+});
+STUDY.content.cole.english.push({
+  "id": "gravity-words-spelling",
+  "type": "spelling",
+  "unit": "Unit 6",
+  "title": "Chapter 6 spelling (Gravity Is Good for Everyone)",
+  "words": [
+    {
+      "word": "grave",
+      "pos": "adjective",
+      "def": "Gloomy; causing heaviness of spirit; or serious. (Root grav = heavy.)",
+      "sentence": "The doctor wore a grave expression as she read the test results."
+    },
+    {
+      "word": "gravitate",
+      "pos": "verb",
+      "def": "To move toward something that pulls you, like a sport or hobby you like. (Root grav = heavy + -ate = to cause to be.)",
+      "sentence": "Kids gravitate toward the playground at recess."
+    },
+    {
+      "word": "aggravate",
+      "pos": "verb",
+      "def": "To make worse or more serious; to bother or annoy. (Root grav = heavy.)",
+      "sentence": "Scratching a mosquito bite will only aggravate the itch."
+    },
+    {
+      "word": "pendulum",
+      "pos": "noun",
+      "def": "An object that hangs down and swings in a regular motion. (Root pend = hang.)",
+      "sentence": "The pendulum in the grandfather clock swings back and forth every second."
+    },
+    {
+      "word": "pendant",
+      "pos": "noun",
+      "def": "A piece of jewelry that hangs around the neck. (Root pend = hang + -ant.)",
+      "sentence": "She wore a silver pendant shaped like a star."
+    },
+    {
+      "word": "appendix",
+      "pos": "noun",
+      "def": "Extra material attached to the end of a written work; it \"hangs on\" the book. (Root pend = hang.)",
+      "sentence": "Look in the appendix at the back of the book for the map."
+    },
+    {
+      "word": "pending",
+      "pos": "adjective",
+      "def": "Hanging or waiting; not yet decided or finished. Can also work like \"until\": Pending a weather report... (Root pend = hang.)",
+      "sentence": "The ski trip is pending until we see the weather report."
+    },
+    {
+      "word": "pensive",
+      "pos": "adjective",
+      "def": "Deep in thought or worried. (Root pens = hang + -ive = performing an action.)",
+      "sentence": "Mia was pensive as she stared out the window and thought about the move."
+    }
+  ]
+});
+STUDY.content.cole.english.push({
+  "id": "gravity-practice",
+  "type": "test",
+  "generated": true,
+  "unit": "Unit 6",
+  "title": "Chapter 6 practice test (Gravity Is Good for Everyone)",
+  "intro": "Practice questions from Chapter 6 of Growing Your Vocabulary: grave, gravitate, aggravate, pendulum, pendant, appendix, pending, pensive, plus the roots grav and pend/pens and the suffixes -ant, -ive and -ate.",
+  "topics": {
+    "1": "What the words mean",
+    "2": "Parts of speech",
+    "3": "Roots and suffixes",
+    "4": "Use it in a sentence",
+    "5": "Analogies",
+    "6": "Spelling"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "ch": 1,
+      "q": "What does \"grave\" mean?",
+      "opts": [
+        "hanging or waiting; not yet decided",
+        "an object that hangs and swings in a regular motion",
+        "to make worse or more serious",
+        "gloomy or serious"
+      ],
+      "ans": 3,
+      "cole": null,
+      "why": "Grave means gloomy or serious."
+    },
+    {
+      "n": 2,
+      "ch": 1,
+      "q": "What does \"gravitate\" mean?",
+      "opts": [
+        "to make worse or more serious",
+        "a piece of jewelry that hangs around the neck",
+        "to move toward something that attracts you",
+        "gloomy or serious"
+      ],
+      "ans": 2,
+      "cole": null,
+      "why": "Gravitate means to move toward something that attracts you."
+    },
+    {
+      "n": 3,
+      "ch": 1,
+      "q": "What does \"aggravate\" mean?",
+      "opts": [
+        "an object that hangs and swings in a regular motion",
+        "a piece of jewelry that hangs around the neck",
+        "hanging or waiting; not yet decided",
+        "to make worse or more serious"
+      ],
+      "ans": 3,
+      "cole": null,
+      "why": "Aggravate means to make worse or more serious."
+    },
+    {
+      "n": 4,
+      "ch": 1,
+      "q": "What does \"pendulum\" mean?",
+      "opts": [
+        "an object that hangs and swings in a regular motion",
+        "to move toward something that attracts you",
+        "deep in thought or worried",
+        "extra material attached to a written work"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "Pendulum means an object that hangs and swings in a regular motion."
+    },
+    {
+      "n": 5,
+      "ch": 1,
+      "q": "What does \"pendant\" mean?",
+      "opts": [
+        "hanging or waiting; not yet decided",
+        "an object that hangs and swings in a regular motion",
+        "a piece of jewelry that hangs around the neck",
+        "to make worse or more serious"
+      ],
+      "ans": 2,
+      "cole": null,
+      "why": "Pendant means a piece of jewelry that hangs around the neck."
+    },
+    {
+      "n": 6,
+      "ch": 1,
+      "q": "What does \"appendix\" mean?",
+      "opts": [
+        "gloomy or serious",
+        "deep in thought or worried",
+        "a piece of jewelry that hangs around the neck",
+        "extra material attached to a written work"
+      ],
+      "ans": 3,
+      "cole": null,
+      "why": "Appendix means extra material attached to a written work."
+    },
+    {
+      "n": 7,
+      "ch": 1,
+      "q": "What does \"pending\" mean?",
+      "opts": [
+        "deep in thought or worried",
+        "hanging or waiting; not yet decided",
+        "to move toward something that attracts you",
+        "an object that hangs and swings in a regular motion"
+      ],
+      "ans": 1,
+      "cole": null,
+      "why": "Pending means hanging or waiting; not yet decided."
+    },
+    {
+      "n": 8,
+      "ch": 1,
+      "q": "What does \"pensive\" mean?",
+      "opts": [
+        "an object that hangs and swings in a regular motion",
+        "extra material attached to a written work",
+        "to make worse or more serious",
+        "deep in thought or worried"
+      ],
+      "ans": 3,
+      "cole": null,
+      "why": "Pensive means deep in thought or worried."
+    },
+    {
+      "n": 9,
+      "ch": 2,
+      "q": "What part of speech is \"grave\"?",
+      "opts": [
+        "adjective",
+        "adverb",
+        "noun",
+        "verb"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "Grave is an adjective. Example: The doctor wore a grave expression as she read the test results."
+    },
+    {
+      "n": 10,
+      "ch": 2,
+      "q": "What part of speech is \"gravitate\"?",
+      "opts": [
+        "adjective",
+        "verb",
+        "noun",
+        "adverb"
+      ],
+      "ans": 1,
+      "cole": null,
+      "why": "Gravitate is a verb. Example: Kids gravitate toward the playground at recess."
+    },
+    {
+      "n": 11,
+      "ch": 2,
+      "q": "What part of speech is \"aggravate\"?",
+      "opts": [
+        "noun",
+        "adjective",
+        "verb",
+        "adverb"
+      ],
+      "ans": 2,
+      "cole": null,
+      "why": "Aggravate is a verb. Example: Scratching a mosquito bite will only aggravate the itch."
+    },
+    {
+      "n": 12,
+      "ch": 2,
+      "q": "What part of speech is \"pendulum\"?",
+      "opts": [
+        "noun",
+        "verb",
+        "adjective",
+        "adverb"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "Pendulum is a noun. Example: The pendulum in the grandfather clock swings back and forth every second."
+    },
+    {
+      "n": 13,
+      "ch": 2,
+      "q": "What part of speech is \"pendant\"?",
+      "opts": [
+        "adjective",
+        "adverb",
+        "verb",
+        "noun"
+      ],
+      "ans": 3,
+      "cole": null,
+      "why": "Pendant is a noun. Example: She wore a silver pendant shaped like a star."
+    },
+    {
+      "n": 14,
+      "ch": 2,
+      "q": "What part of speech is \"appendix\"?",
+      "opts": [
+        "adverb",
+        "verb",
+        "adjective",
+        "noun"
+      ],
+      "ans": 3,
+      "cole": null,
+      "why": "Appendix is a noun. Example: Look in the appendix at the back of the book for the map."
+    },
+    {
+      "n": 15,
+      "ch": 2,
+      "q": "What part of speech is \"pending\"?",
+      "opts": [
+        "verb",
+        "adjective",
+        "noun",
+        "adverb"
+      ],
+      "ans": 1,
+      "cole": null,
+      "why": "Pending is an adjective. Example: The ski trip is pending until we see the weather report."
+    },
+    {
+      "n": 16,
+      "ch": 2,
+      "q": "What part of speech is \"pensive\"?",
+      "opts": [
+        "adjective",
+        "verb",
+        "noun",
+        "adverb"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "Pensive is an adjective. Example: Mia was pensive as she stared out the window and thought about the move."
+    },
+    {
+      "n": 17,
+      "ch": 3,
+      "q": "The root GRAV means...",
+      "opts": [
+        "hang",
+        "move",
+        "heavy",
+        "write"
+      ],
+      "ans": 2,
+      "cole": null,
+      "why": "GRAV comes from the Latin gravis, \"heavy,\" and gravare, \"to burden.\""
+    },
+    {
+      "n": 18,
+      "ch": 3,
+      "q": "The roots PEND and PENS mean...",
+      "opts": [
+        "hang",
+        "carry",
+        "heavy",
+        "throw"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "PEND and PENS come from the Latin pendere and pensum, \"to hang.\""
+    },
+    {
+      "n": 19,
+      "ch": 3,
+      "q": "Which group of words all come from the root GRAV?",
+      "opts": [
+        "aggravate, pending, pensive",
+        "gravitate, pendulum, appendix",
+        "grave, gravitate, aggravate",
+        "grave, pendant, pensive"
+      ],
+      "ans": 2,
+      "cole": null,
+      "why": "Grave, gravitate and aggravate all come from grav (heavy)."
+    },
+    {
+      "n": 20,
+      "ch": 3,
+      "q": "Which group of words all come from the roots PEND or PENS?",
+      "opts": [
+        "pending, gravitate, pendant, appendix",
+        "pendant, appendix, aggravate, pensive",
+        "pendulum, grave, pending, pensive",
+        "pendulum, pendant, appendix, pending, pensive"
+      ],
+      "ans": 3,
+      "cole": null,
+      "why": "Pendulum, pendant, appendix, pending and pensive all have the idea of hanging."
+    },
+    {
+      "n": 21,
+      "ch": 3,
+      "q": "The suffix -ive means...",
+      "opts": [
+        "performing a specific action",
+        "to cause to be",
+        "without",
+        "being acted upon"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "-ive means performing a specific action, like disrupt + -ive = disruptive."
+    },
+    {
+      "n": 22,
+      "ch": 3,
+      "q": "The suffix -ant is used to show that something is...",
+      "opts": [
+        "being acted upon (like coolant, used to cool)",
+        "performing a specific action",
+        "very small",
+        "to make or cause to be"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "-ant shows something is being acted upon. Cool + -ant = coolant, something used to cool."
+    },
+    {
+      "n": 23,
+      "ch": 3,
+      "q": "The suffix -ate means...",
+      "opts": [
+        "to cause to be, or to make",
+        "performing a specific action",
+        "being acted upon",
+        "not"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "-ate means \"to cause to be\" or \"to make.\" To gravitate is to cause to move forward."
+    },
+    {
+      "n": 24,
+      "ch": 3,
+      "q": "Why is the extra material at the back of a book called an appendix?",
+      "opts": [
+        "It \"hangs on\" the book (root pend = hang)",
+        "It is the heavy part of the book (grav)",
+        "It tells you where to move",
+        "It is the part you think about (pens)"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "Appendix comes from pend (hang): it hangs on the book."
+    },
+    {
+      "n": 25,
+      "ch": 4,
+      "q": "The ____ of the clock swung back and forth all night.",
+      "opts": [
+        "pendulum",
+        "appendix",
+        "grave",
+        "aggravate"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "\"The pendulum of the clock swung back and forth all night.\" fits because pendulum means an object that hangs and swings in a regular motion."
+    },
+    {
+      "n": 26,
+      "ch": 4,
+      "q": "My grandmother gave me a gold ____ with a tiny pearl.",
+      "opts": [
+        "pendant",
+        "grave",
+        "pending",
+        "appendix"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "\"My grandmother gave me a gold pendant with a tiny pearl.\" fits because pendant means a piece of jewelry that hangs around the neck."
+    },
+    {
+      "n": 27,
+      "ch": 4,
+      "q": "Look in the ____ at the back of the book to find the map.",
+      "opts": [
+        "pendant",
+        "grave",
+        "appendix",
+        "pensive"
+      ],
+      "ans": 2,
+      "cole": null,
+      "why": "\"Look in the appendix at the back of the book to find the map.\" fits because appendix means extra material attached to a written work."
+    },
+    {
+      "n": 28,
+      "ch": 4,
+      "q": "The decision is still ____, so we have to wait.",
+      "opts": [
+        "aggravate",
+        "pending",
+        "pendulum",
+        "gravitate"
+      ],
+      "ans": 1,
+      "cole": null,
+      "why": "\"The decision is still pending, so we have to wait.\" fits because pending means hanging or waiting; not yet decided."
+    },
+    {
+      "n": 29,
+      "ch": 4,
+      "q": "Mia was ____ as she stared at the rain and thought about her move.",
+      "opts": [
+        "pendant",
+        "appendix",
+        "pendulum",
+        "pensive"
+      ],
+      "ans": 3,
+      "cole": null,
+      "why": "\"Mia was pensive as she stared at the rain and thought about her move.\" fits because pensive means deep in thought or worried."
+    },
+    {
+      "n": 30,
+      "ch": 4,
+      "q": "The firefighter's ____ face showed that the situation was serious.",
+      "opts": [
+        "pendant",
+        "appendix",
+        "grave",
+        "pensive"
+      ],
+      "ans": 2,
+      "cole": null,
+      "why": "\"The firefighter's grave face showed that the situation was serious.\" fits because grave means gloomy or serious."
+    },
+    {
+      "n": 31,
+      "ch": 4,
+      "q": "Moths ____ toward a porch light at night.",
+      "opts": [
+        "pendulum",
+        "gravitate",
+        "aggravate",
+        "pendant"
+      ],
+      "ans": 1,
+      "cole": null,
+      "why": "\"Moths gravitate toward a porch light at night.\" fits because gravitate means to move toward something that attracts you."
+    },
+    {
+      "n": 32,
+      "ch": 4,
+      "q": "Poking a sore tooth will only ____ the pain.",
+      "opts": [
+        "aggravate",
+        "pendulum",
+        "pensive",
+        "pendant"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "\"Poking a sore tooth will only aggravate the pain.\" fits because aggravate means to make worse or more serious."
+    },
+    {
+      "n": 33,
+      "ch": 5,
+      "q": "Waiting is to pending as thoughtful is to ____.",
+      "opts": [
+        "pendant",
+        "pensive",
+        "grave",
+        "appendix"
+      ],
+      "ans": 1,
+      "cole": null,
+      "why": "Pending means waiting. Pensive means deep in thought."
+    },
+    {
+      "n": 34,
+      "ch": 5,
+      "q": "Happy is to joyful as serious is to ____.",
+      "opts": [
+        "pensive",
+        "gravitate",
+        "grave",
+        "pendulum"
+      ],
+      "ans": 2,
+      "cole": null,
+      "why": "Grave means serious or gloomy."
+    },
+    {
+      "n": 35,
+      "ch": 5,
+      "q": "Improve is to make better as ____ is to make worse.",
+      "opts": [
+        "aggravate",
+        "pending",
+        "gravitate",
+        "pendant"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "Aggravate means to make worse."
+    },
+    {
+      "n": 36,
+      "ch": 5,
+      "q": "Ring is to finger as pendant is to ____.",
+      "opts": [
+        "book",
+        "neck",
+        "wrist",
+        "ear"
+      ],
+      "ans": 1,
+      "cole": null,
+      "why": "A pendant hangs around the neck."
+    },
+    {
+      "n": 37,
+      "ch": 5,
+      "q": "Run is to jog as move toward is to ____.",
+      "opts": [
+        "gravitate",
+        "pensive",
+        "aggravate",
+        "pending"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "To gravitate is to move toward something that pulls you."
+    },
+    {
+      "n": 38,
+      "ch": 6,
+      "q": "Which one is spelled correctly?",
+      "opts": [
+        "agravate",
+        "agrravate",
+        "aggravate",
+        "aggrovate"
+      ],
+      "ans": 2,
+      "cole": null,
+      "why": "The correct spelling is aggravate."
+    },
+    {
+      "n": 39,
+      "ch": 6,
+      "q": "Which one is spelled correctly?",
+      "opts": [
+        "pendulum",
+        "penduluum",
+        "pendelum",
+        "pendulem"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "The correct spelling is pendulum."
+    },
+    {
+      "n": 40,
+      "ch": 6,
+      "q": "Which one is spelled correctly?",
+      "opts": [
+        "appendix",
+        "appendex",
+        "apendix",
+        "appendicks"
+      ],
+      "ans": 0,
+      "cole": null,
+      "why": "The correct spelling is appendix."
+    },
+    {
+      "n": 41,
+      "ch": 6,
+      "q": "Which one is spelled correctly?",
+      "opts": [
+        "pensiv",
+        "pencive",
+        "pensive",
+        "pensave"
+      ],
+      "ans": 2,
+      "cole": null,
+      "why": "The correct spelling is pensive."
+    },
+    {
+      "n": 42,
+      "ch": 6,
+      "q": "Which one is spelled correctly?",
+      "opts": [
+        "graviatate",
+        "gravitate",
+        "gravitaite",
+        "gravatate"
+      ],
+      "ans": 1,
+      "cole": null,
+      "why": "The correct spelling is gravitate."
+    },
+    {
+      "n": 43,
+      "ch": 6,
+      "q": "Which one is spelled correctly?",
+      "opts": [
+        "pendding",
+        "pendng",
+        "pendeng",
+        "pending"
+      ],
+      "ans": 3,
+      "cole": null,
+      "why": "The correct spelling is pending."
+    },
+    {
+      "n": 44,
+      "ch": 6,
+      "q": "Which one is spelled correctly?",
+      "opts": [
+        "pendint",
+        "pendant",
+        "pendent",
+        "pendunt"
+      ],
+      "ans": 1,
+      "cole": null,
+      "why": "The correct spelling is pendant. (Pendent is a different word.)"
+    }
+  ],
+  "terms": [
+    {
+      "word": "grave",
+      "def": "gloomy or serious"
+    },
+    {
+      "word": "gravitate",
+      "def": "to move toward something that attracts you"
+    },
+    {
+      "word": "aggravate",
+      "def": "to make worse or more serious"
+    },
+    {
+      "word": "pendulum",
+      "def": "an object that hangs and swings in a regular motion"
+    },
+    {
+      "word": "pendant",
+      "def": "a piece of jewelry that hangs around the neck"
+    },
+    {
+      "word": "appendix",
+      "def": "extra material attached to a written work"
+    },
+    {
+      "word": "pending",
+      "def": "hanging or waiting; not yet decided"
+    },
+    {
+      "word": "pensive",
+      "def": "deep in thought or worried"
+    }
+  ]
+});
+STUDY.content.cole.english.push({
+  "id": "gravity-writing",
+  "type": "prompts",
+  "unit": "Unit 6",
+  "title": "Chapter 6 sentences and writing",
+  "intro": "Write your answers on paper, then tick each one when you are happy with it. For every word, be able to spell it, say what it means, name the part of speech and use it in a sentence.",
+  "groups": [
+    {
+      "title": "Use each word in a sentence of your own",
+      "qs": [
+        {
+          "n": 1,
+          "q": "grave (adjective): write a sentence that shows you know what it means."
+        },
+        {
+          "n": 2,
+          "q": "gravitate (verb): write a sentence that shows you know what it means."
+        },
+        {
+          "n": 3,
+          "q": "aggravate (verb): write a sentence that shows you know what it means."
+        },
+        {
+          "n": 4,
+          "q": "pendulum (noun): write a sentence that shows you know what it means."
+        },
+        {
+          "n": 5,
+          "q": "pendant (noun): write a sentence that shows you know what it means."
+        },
+        {
+          "n": 6,
+          "q": "appendix (noun): write a sentence that shows you know what it means."
+        },
+        {
+          "n": 7,
+          "q": "pending (adjective): write a sentence that shows you know what it means."
+        },
+        {
+          "n": 8,
+          "q": "pensive (adjective): write a sentence that shows you know what it means."
+        }
+      ]
+    },
+    {
+      "title": "Personalize it",
+      "qs": [
+        {
+          "n": 9,
+          "q": "We have all been aggravated by something or someone. Describe your biggest pet peeve and explain why it aggravates you."
+        },
+        {
+          "n": 10,
+          "q": "Describe a grave situation and explain why it was so serious or sad."
+        },
+        {
+          "n": 11,
+          "q": "When was the last time you saw someone looking pensive? What might have been on that person's mind?"
+        },
+        {
+          "n": 12,
+          "q": "If you were creating an appendix for your school handbook, what would it include, and why?"
+        }
+      ]
+    },
+    {
+      "title": "Roots and suffixes",
+      "qs": [
+        {
+          "n": 13,
+          "q": "The suffixes -tion and -al plus the root grav make gravitational. What effect does the sun's gravitational pull have on Earth?"
+        },
+        {
+          "n": 14,
+          "q": "The prefix a- can mean \"on.\" What do you think append means? Use the root pend to write a sentence with append."
+        },
+        {
+          "n": 15,
+          "q": "Add -tion to a word from this chapter to mean \"the act of making something worse.\" Use it in a sentence."
+        },
+        {
+          "n": 16,
+          "q": "Appendicitis is inflammation of the appendix. An appendectomy is surgery to remove it. What do the suffixes -itis and -ectomy mean?"
+        }
+      ]
+    }
+  ]
+});
