@@ -2,7 +2,7 @@
 // Each item: subject (id), what (what to send), due (YYYY-MM-DD, optional), why (the assignment it is for).
 window.STUDY = window.STUDY || { content: {} };
 STUDY.needs = {
-  updated: "2026-12-06",
+  updated: "2026-12-07",
   cole: [
     { subject: "science", what: "Virus notes or study guide", due: "2026-12-07", why: "Viruses and Bacteria test (bacteria cell set is ready)" },
     { subject: "science", what: "Extra credit instructions", due: "2026-12-07", why: "Viruses and Bacteria test extra credit" },
