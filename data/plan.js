@@ -5,7 +5,7 @@
 window.STUDY = window.STUDY || { content: {} };
 STUDY.plan = {
   cole: {
-    updated: "2026-12-08",
+    updated: "2026-12-09",
     // evening capacity in minutes by weekday number (0 = Sun). free: true marks evenings used for head starts.
     evenings: {
       1: { label: "Soccer night", cap: 40 },
@@ -24,6 +24,7 @@ STUDY.plan = {
       { date: "2026-12-07", subject: "science", subj: "Science", kind: "task", title: "Viruses and Bacteria test extra credit", needs: "no details on the calendar", send: "Extra credit instructions for the Viruses and Bacteria test" },
       { date: "2026-12-07", subject: "science", subj: "Science", kind: "test", title: "Viruses and Bacteria test", needs: "needs virus notes (bacteria cell set is ready)", send: "Virus notes or study guide for the Viruses and Bacteria test", studyLabel: "Viruses and Bacteria", studyNeeds: "needs virus notes" },
       { date: "2026-12-08", subject: "science", subj: "Science", kind: "task", title: "CDC Outbreak (OneNote labs and activities section)" },
+      { date: "2026-12-09", subject: "english", subj: "English", kind: "task", title: "Lesson 6 vocabulary worksheet (roots, definitions, parts of speech, sentence completions)" },
       { date: "2026-12-10", subject: "civics", subj: "Civics", kind: "task", title: "American values poster (assignment in OneNote)" },
       { date: "2026-12-10", subject: "math", subj: "Math", kind: "quiz", title: "Math quiz: proportions (do the ratios form a proportion; solve by scaling and cross-products)", needs: "needs study guide", send: "Proportions notes", studyLabel: "Proportions", studyNeeds: "needs notes" },
       { date: "2026-12-11", subject: "english", subj: "English", kind: "quiz", title: "English vocab quiz: Chapter 6 definitions (Gravity Is Good for Everyone)", setId: "gravity-words", ready: true, studyLabel: "Chapter 6 words", studyKey: "english-ch6", practice: "spelling, meanings, parts of speech, sentences" },
@@ -43,7 +44,8 @@ STUDY.plan = {
       { date: "2026-12-24", text: "Christmas break" },
       { date: "2026-12-25", text: "Christmas break" },
       { date: "2026-12-28", text: "Christmas break" },
-      { date: "2026-12-29", text: "Christmas break" }
+      { date: "2026-12-29", text: "Christmas break" },
+      { date: "2026-12-30", text: "Christmas break" }
     ]
   }
 };
