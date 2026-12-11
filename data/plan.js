@@ -5,7 +5,7 @@
 window.STUDY = window.STUDY || { content: {} };
 STUDY.plan = {
   cole: {
-    updated: "2026-12-09",
+    updated: "2026-12-10",
     // evening capacity in minutes by weekday number (0 = Sun). free: true marks evenings used for head starts.
     evenings: {
       1: { label: "Soccer night", cap: 40 },
@@ -25,11 +25,14 @@ STUDY.plan = {
       { date: "2026-12-07", subject: "science", subj: "Science", kind: "test", title: "Viruses and Bacteria test", needs: "needs virus notes (bacteria cell set is ready)", send: "Virus notes or study guide for the Viruses and Bacteria test", studyLabel: "Viruses and Bacteria", studyNeeds: "needs virus notes" },
       { date: "2026-12-08", subject: "science", subj: "Science", kind: "task", title: "CDC Outbreak (OneNote labs and activities section)" },
       { date: "2026-12-09", subject: "english", subj: "English", kind: "task", title: "Lesson 6 vocabulary worksheet (roots, definitions, parts of speech, sentence completions)" },
-      { date: "2026-12-10", subject: "civics", subj: "Civics", kind: "task", title: "American values poster (assignment in OneNote)" },
-      { date: "2026-12-10", subject: "math", subj: "Math", kind: "quiz", title: "Math quiz: proportions (do the ratios form a proportion; solve by scaling and cross-products)", needs: "needs study guide", send: "Proportions notes", studyLabel: "Proportions", studyNeeds: "needs notes" },
+      { date: "2026-12-09", subject: "english", subj: "English", kind: "task", title: "Miss Awful comprehension questions (classwork grade)" },
+      { date: "2026-12-11", subject: "science", subj: "Science", kind: "task", title: "The Amazing Way Plants Defend Themselves" },
+      { date: "2026-12-11", subject: "latin", subj: "Latin", kind: "task", title: "Latin Ch. 3: Hercules and the Twelve Labors" },
       { date: "2026-12-11", subject: "english", subj: "English", kind: "quiz", title: "English vocab quiz: Chapter 6 definitions (Gravity Is Good for Everyone)", setId: "gravity-words", ready: true, studyLabel: "Chapter 6 words", studyKey: "english-ch6", practice: "spelling, meanings, parts of speech, sentences" },
       { date: "2026-12-11", subject: "english", subj: "English", kind: "quiz", title: "Chapter 6 spelling quiz", setId: "gravity-words-spelling", ready: "Chapter 6 spelling, 8 words ready", studyLabel: "Chapter 6 words", studyKey: "english-ch6", practice: "spelling, meanings, parts of speech, sentences" },
+      { date: "2026-12-14", subject: "math", subj: "Math", kind: "quiz", title: "Math quiz: proportions (do the ratios form a proportion; solve by scaling and cross-products)", needs: "needs study guide", send: "Proportions notes", studyLabel: "Proportions", studyNeeds: "needs notes" },
       { date: "2026-12-14", subject: "english", subj: "English", kind: "test", title: "Wink comprehension test", setId: "wink-ch-9-18-practice", ready: "Wink chapters 9-18 practice test, 18 questions, plus chapters 19-31 sets ready", studyLabel: "Wink", studyKey: "english-wink", practice: "practice test" },
+      { date: "2026-12-14", subject: "civics", subj: "Civics", kind: "task", title: "American values poster (assignment in OneNote)" },
       { date: "2026-12-15", subject: "english", subj: "English", kind: "test", title: "Wink writing test (short answers and paragraph)", setId: "wink-ch-19-31-questions", ready: "Wink discussion questions ready", studyLabel: "Wink", studyKey: "english-wink", practice: "answer questions out loud" },
       { date: "2026-12-15", subject: "theology", subj: "Theology", kind: "task", title: "Independent World Changer planning page" },
       { date: "2026-12-16", subject: "math", subj: "Math", kind: "test", title: "Math Chapter 3 test (ratios, rates and unit rates, proportions)", needs: "needs study guide", send: "Chapter 3 review or study guide", studyLabel: "Math Chapter 3", studyNeeds: "needs study guide" },
@@ -45,7 +48,8 @@ STUDY.plan = {
       { date: "2026-12-25", text: "Christmas break" },
       { date: "2026-12-28", text: "Christmas break" },
       { date: "2026-12-29", text: "Christmas break" },
-      { date: "2026-12-30", text: "Christmas break" }
+      { date: "2026-12-30", text: "Christmas break" },
+      { date: "2026-12-31", text: "New Year's Eve holiday" }
     ]
   }
 };
