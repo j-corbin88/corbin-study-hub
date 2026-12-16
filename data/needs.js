@@ -2,10 +2,10 @@
 // Each item: subject (id), what (what to send), due (YYYY-MM-DD, optional), why (the assignment it is for).
 window.STUDY = window.STUDY || { content: {} };
 STUDY.needs = {
-  updated: "2026-12-14",
+  updated: "2026-12-15",
   cole: [
-    { subject: "math", what: "Proportions notes", due: "2026-12-14", why: "Math quiz on proportions" },
     { subject: "math", what: "Chapter 3 review or study guide", due: "2026-12-16", why: "Math Chapter 3 test (ratios, rates, proportions)" },
+    { subject: "science", what: "Plant unit notes or study guide", due: "2026-12-16", why: "Science plant quiz" },
     { subject: "civics", what: "Study guide for the next unit", why: "Next test (geography test was Oct 27)" },
   ],
   grace: [
