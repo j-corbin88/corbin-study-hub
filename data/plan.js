@@ -5,7 +5,7 @@
 window.STUDY = window.STUDY || { content: {} };
 STUDY.plan = {
   cole: {
-    updated: "2026-12-15",
+    updated: "2026-12-16",
     // evening capacity in minutes by weekday number (0 = Sun). free: true marks evenings used for head starts.
     evenings: {
       1: { label: "Soccer night", cap: 40 },
@@ -21,9 +21,10 @@ STUDY.plan = {
     due: [
       { date: "2026-12-14", subject: "math", subj: "Math", kind: "quiz", title: "Math quiz: proportions (do the ratios form a proportion; solve by scaling and cross-products)", needs: "needs study guide", send: "Proportions notes", studyLabel: "Proportions", studyNeeds: "needs notes" },
       { date: "2026-12-14", subject: "english", subj: "English", kind: "test", title: "Wink comprehension test", setId: "wink-ch-9-18-practice", ready: "Wink chapters 9-18 practice test, 18 questions, plus chapters 19-31 sets ready", studyLabel: "Wink", studyKey: "english-wink", practice: "practice test" },
-            { date: "2026-12-14", subject: "latin", subj: "Latin", kind: "task", title: "Latin Ch. 4: \"Archaeology\" and \"Civilization\" reading comprehension questions" },
+      { date: "2026-12-14", subject: "latin", subj: "Latin", kind: "task", title: "Latin Ch. 4: \"Archaeology\" and \"Civilization\" reading comprehension questions" },
       { date: "2026-12-14", subject: "pe", subj: "PE", kind: "task", title: "PE uniform" },
       { date: "2026-12-15", subject: "english", subj: "English", kind: "test", title: "Wink writing test (short answers and paragraph)", setId: "wink-ch-19-31-questions", ready: "Wink discussion questions ready", studyLabel: "Wink", studyKey: "english-wink", practice: "answer questions out loud" },
+      { date: "2026-12-15", subject: "latin", subj: "Latin", kind: "task", title: "Latin Colores presentation (say 7 colors in Latin from memory, with props)" },
       { date: "2026-12-15", subject: "math", subj: "Math", kind: "task", title: "Math Chapter 3 review worksheet" },
       { date: "2026-12-15", subject: "pe", subj: "PE", kind: "task", title: "PE uniform" },
       { date: "2026-12-15", subject: "theology", subj: "Theology", kind: "task", title: "Independent World Changer planning page" },
