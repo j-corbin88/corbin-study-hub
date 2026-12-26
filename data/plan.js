@@ -5,7 +5,7 @@
 window.STUDY = window.STUDY || { content: {} };
 STUDY.plan = {
   cole: {
-    updated: "2026-12-24",
+    updated: "2026-12-25",
     // evening capacity in minutes by weekday number (0 = Sun). free: true marks evenings used for head starts.
     evenings: {
       1: { label: "Soccer night", cap: 40 },
@@ -32,7 +32,8 @@ STUDY.plan = {
       { date: "2027-01-01", text: "New Year's Day holiday" },
       { date: "2027-01-04", text: "Sugar Rush robotics tournament in Hershey (Jan 3-4)" },
       { date: "2027-01-04", text: "Classes resume after Christmas break" },
-      { date: "2027-01-14", text: "Grade 6-12 exams" }
+      { date: "2027-01-14", text: "Grade 6-12 exams" },
+      { date: "2027-01-15", text: "Make-up exams / professional day, no classes" }
     ]
   }
 };
