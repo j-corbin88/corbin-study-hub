@@ -5,7 +5,7 @@
 window.STUDY = window.STUDY || { content: {} };
 STUDY.plan = {
   cole: {
-    updated: "2026-12-27",
+    updated: "2026-12-28",
     // evening capacity in minutes by weekday number (0 = Sun). free: true marks evenings used for head starts.
     evenings: {
       1: { label: "Soccer night", cap: 40 },
@@ -20,11 +20,6 @@ STUDY.plan = {
     ],
     due: [],
     coming: [
-      { date: "2026-12-21", text: "Christmas break" },
-      { date: "2026-12-22", text: "Christmas break" },
-      { date: "2026-12-23", text: "Christmas break" },
-      { date: "2026-12-24", text: "Christmas break" },
-      { date: "2026-12-25", text: "Christmas break" },
       { date: "2026-12-28", text: "Christmas break" },
       { date: "2026-12-29", text: "Christmas break" },
       { date: "2026-12-30", text: "Christmas break" },
@@ -34,7 +29,8 @@ STUDY.plan = {
       { date: "2027-01-04", text: "Classes resume after Christmas break" },
       { date: "2027-01-14", text: "Grade 6-12 exams" },
       { date: "2027-01-15", text: "Make-up exams / professional day, no classes" },
-      { date: "2027-01-16", text: "Cardinal Classic robotics tournament at Calvert Hall (skills evening of Jan 15, main competition Jan 16)" }
+      { date: "2027-01-16", text: "Cardinal Classic robotics tournament at Calvert Hall (skills evening of Jan 15, main competition Jan 16)" },
+      { date: "2027-01-18", text: "Martin Luther King Jr. holiday" }
     ]
   }
 };
